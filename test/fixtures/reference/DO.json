@@ -14,7 +14,7 @@
       ["2010-06-03","2010-06-03 00:00:00","2010-06-04 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2010-08-16","2010-08-16 00:00:00","2010-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2010-09-24","2010-09-24 00:00:00","2010-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2010-11-08","2010-11-08 00:00:00","2010-11-09 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2010-11-06","2010-11-06 00:00:00","2010-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2010-12-25","2010-12-25 00:00:00","2010-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2011": [
@@ -28,7 +28,7 @@
       ["2011-06-23","2011-06-23 00:00:00","2011-06-24 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2011-08-16","2011-08-16 00:00:00","2011-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2011-09-24","2011-09-24 00:00:00","2011-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2011-11-06","2011-11-06 00:00:00","2011-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2011-11-06","2011-11-06 00:00:00","2011-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2011-12-25","2011-12-25 00:00:00","2011-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2012": [
@@ -42,7 +42,7 @@
       ["2012-06-07","2012-06-07 00:00:00","2012-06-08 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2012-08-16","2012-08-16 00:00:00","2012-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2012-09-24","2012-09-24 00:00:00","2012-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2012-11-12","2012-11-12 00:00:00","2012-11-13 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2012-11-05","2012-11-05 00:00:00","2012-11-06 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2012-12-25","2012-12-25 00:00:00","2012-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2013": [
@@ -56,7 +56,7 @@
       ["2013-05-30","2013-05-30 00:00:00","2013-05-31 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2013-08-16","2013-08-16 00:00:00","2013-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2013-09-24","2013-09-24 00:00:00","2013-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2013-11-11","2013-11-11 00:00:00","2013-11-12 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2013-11-04","2013-11-04 00:00:00","2013-11-05 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2013-12-25","2013-12-25 00:00:00","2013-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2014": [
@@ -70,7 +70,7 @@
       ["2014-06-19","2014-06-19 00:00:00","2014-06-20 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2014-08-16","2014-08-16 00:00:00","2014-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2014-09-24","2014-09-24 00:00:00","2014-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2014-11-10","2014-11-10 00:00:00","2014-11-11 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2014-11-10","2014-11-10 00:00:00","2014-11-11 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2014-12-25","2014-12-25 00:00:00","2014-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2015": [
@@ -84,7 +84,7 @@
       ["2015-06-04","2015-06-04 00:00:00","2015-06-05 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2015-08-16","2015-08-16 00:00:00","2015-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2015-09-24","2015-09-24 00:00:00","2015-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2015-11-09","2015-11-09 00:00:00","2015-11-10 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2015-11-09","2015-11-09 00:00:00","2015-11-10 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2015-12-25","2015-12-25 00:00:00","2015-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2016": [
@@ -98,7 +98,7 @@
       ["2016-05-26","2016-05-26 00:00:00","2016-05-27 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2016-08-16","2016-08-16 00:00:00","2016-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2016-09-24","2016-09-24 00:00:00","2016-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2016-11-06","2016-11-06 00:00:00","2016-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2016-11-06","2016-11-06 00:00:00","2016-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2016-12-25","2016-12-25 00:00:00","2016-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2017": [
@@ -112,7 +112,7 @@
       ["2017-06-15","2017-06-15 00:00:00","2017-06-16 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2017-08-16","2017-08-16 00:00:00","2017-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2017-09-24","2017-09-24 00:00:00","2017-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2017-11-06","2017-11-06 00:00:00","2017-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2017-11-06","2017-11-06 00:00:00","2017-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2017-12-25","2017-12-25 00:00:00","2017-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2018": [
@@ -126,7 +126,7 @@
       ["2018-05-31","2018-05-31 00:00:00","2018-06-01 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2018-08-16","2018-08-16 00:00:00","2018-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2018-09-24","2018-09-24 00:00:00","2018-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2018-11-12","2018-11-12 00:00:00","2018-11-13 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2018-11-05","2018-11-05 00:00:00","2018-11-06 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2018-12-25","2018-12-25 00:00:00","2018-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2019": [
@@ -140,7 +140,7 @@
       ["2019-06-20","2019-06-20 00:00:00","2019-06-21 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2019-08-16","2019-08-16 00:00:00","2019-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2019-09-24","2019-09-24 00:00:00","2019-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2019-11-11","2019-11-11 00:00:00","2019-11-12 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2019-11-04","2019-11-04 00:00:00","2019-11-05 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2019-12-25","2019-12-25 00:00:00","2019-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2020": [
@@ -154,7 +154,7 @@
       ["2020-06-11","2020-06-11 00:00:00","2020-06-12 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2020-08-16","2020-08-16 00:00:00","2020-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2020-09-24","2020-09-24 00:00:00","2020-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2020-11-09","2020-11-09 00:00:00","2020-11-10 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2020-11-09","2020-11-09 00:00:00","2020-11-10 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2020-12-25","2020-12-25 00:00:00","2020-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2021": [
@@ -168,7 +168,7 @@
       ["2021-06-03","2021-06-03 00:00:00","2021-06-04 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2021-08-16","2021-08-16 00:00:00","2021-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2021-09-24","2021-09-24 00:00:00","2021-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2021-11-08","2021-11-08 00:00:00","2021-11-09 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2021-11-06","2021-11-06 00:00:00","2021-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2021-12-25","2021-12-25 00:00:00","2021-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2022": [
@@ -182,7 +182,7 @@
       ["2022-06-16","2022-06-16 00:00:00","2022-06-17 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2022-08-16","2022-08-16 00:00:00","2022-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2022-09-24","2022-09-24 00:00:00","2022-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2022-11-06","2022-11-06 00:00:00","2022-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2022-11-06","2022-11-06 00:00:00","2022-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2022-12-25","2022-12-25 00:00:00","2022-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2023": [
@@ -196,7 +196,7 @@
       ["2023-06-08","2023-06-08 00:00:00","2023-06-09 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2023-08-16","2023-08-16 00:00:00","2023-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2023-09-24","2023-09-24 00:00:00","2023-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2023-11-06","2023-11-06 00:00:00","2023-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2023-11-06","2023-11-06 00:00:00","2023-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2023-12-25","2023-12-25 00:00:00","2023-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2024": [
@@ -210,7 +210,7 @@
       ["2024-05-30","2024-05-30 00:00:00","2024-05-31 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2024-08-16","2024-08-16 00:00:00","2024-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2024-09-24","2024-09-24 00:00:00","2024-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2024-11-11","2024-11-11 00:00:00","2024-11-12 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2024-11-04","2024-11-04 00:00:00","2024-11-05 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2024-12-25","2024-12-25 00:00:00","2024-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2025": [
@@ -224,7 +224,7 @@
       ["2025-06-19","2025-06-19 00:00:00","2025-06-20 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2025-08-16","2025-08-16 00:00:00","2025-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2025-09-24","2025-09-24 00:00:00","2025-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2025-11-10","2025-11-10 00:00:00","2025-11-11 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2025-11-10","2025-11-10 00:00:00","2025-11-11 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2025-12-25","2025-12-25 00:00:00","2025-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2026": [
@@ -238,7 +238,7 @@
       ["2026-06-04","2026-06-04 00:00:00","2026-06-05 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2026-08-16","2026-08-16 00:00:00","2026-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2026-09-24","2026-09-24 00:00:00","2026-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2026-11-09","2026-11-09 00:00:00","2026-11-10 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2026-11-09","2026-11-09 00:00:00","2026-11-10 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2026-12-25","2026-12-25 00:00:00","2026-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2027": [
@@ -252,7 +252,7 @@
       ["2027-05-27","2027-05-27 00:00:00","2027-05-28 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2027-08-16","2027-08-16 00:00:00","2027-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2027-09-24","2027-09-24 00:00:00","2027-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2027-11-08","2027-11-08 00:00:00","2027-11-09 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2027-11-06","2027-11-06 00:00:00","2027-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2027-12-25","2027-12-25 00:00:00","2027-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2028": [
@@ -266,7 +266,7 @@
       ["2028-06-15","2028-06-15 00:00:00","2028-06-16 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2028-08-16","2028-08-16 00:00:00","2028-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2028-09-24","2028-09-24 00:00:00","2028-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2028-11-06","2028-11-06 00:00:00","2028-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2028-11-06","2028-11-06 00:00:00","2028-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2028-12-25","2028-12-25 00:00:00","2028-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2029": [
@@ -280,7 +280,7 @@
       ["2029-05-31","2029-05-31 00:00:00","2029-06-01 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2029-08-16","2029-08-16 00:00:00","2029-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2029-09-24","2029-09-24 00:00:00","2029-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2029-11-12","2029-11-12 00:00:00","2029-11-13 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2029-11-05","2029-11-05 00:00:00","2029-11-06 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2029-12-25","2029-12-25 00:00:00","2029-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2030": [
@@ -294,7 +294,7 @@
       ["2030-06-20","2030-06-20 00:00:00","2030-06-21 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2030-08-16","2030-08-16 00:00:00","2030-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2030-09-24","2030-09-24 00:00:00","2030-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2030-11-11","2030-11-11 00:00:00","2030-11-12 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2030-11-04","2030-11-04 00:00:00","2030-11-05 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2030-12-25","2030-12-25 00:00:00","2030-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2031": [
@@ -308,7 +308,7 @@
       ["2031-06-12","2031-06-12 00:00:00","2031-06-13 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2031-08-16","2031-08-16 00:00:00","2031-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2031-09-24","2031-09-24 00:00:00","2031-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2031-11-10","2031-11-10 00:00:00","2031-11-11 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2031-11-10","2031-11-10 00:00:00","2031-11-11 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2031-12-25","2031-12-25 00:00:00","2031-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2032": [
@@ -322,7 +322,7 @@
       ["2032-05-27","2032-05-27 00:00:00","2032-05-28 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2032-08-16","2032-08-16 00:00:00","2032-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2032-09-24","2032-09-24 00:00:00","2032-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2032-11-08","2032-11-08 00:00:00","2032-11-09 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2032-11-06","2032-11-06 00:00:00","2032-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2032-12-25","2032-12-25 00:00:00","2032-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2033": [
@@ -336,7 +336,7 @@
       ["2033-06-16","2033-06-16 00:00:00","2033-06-17 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2033-08-16","2033-08-16 00:00:00","2033-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2033-09-24","2033-09-24 00:00:00","2033-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2033-11-06","2033-11-06 00:00:00","2033-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2033-11-06","2033-11-06 00:00:00","2033-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2033-12-25","2033-12-25 00:00:00","2033-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2034": [
@@ -350,7 +350,7 @@
       ["2034-06-08","2034-06-08 00:00:00","2034-06-09 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2034-08-16","2034-08-16 00:00:00","2034-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2034-09-24","2034-09-24 00:00:00","2034-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2034-11-06","2034-11-06 00:00:00","2034-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2034-11-06","2034-11-06 00:00:00","2034-11-07 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2034-12-25","2034-12-25 00:00:00","2034-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2035": [
@@ -364,7 +364,7 @@
       ["2035-05-24","2035-05-24 00:00:00","2035-05-25 00:00:00","Corpus Christi","public","easter 60",false,null],
       ["2035-08-16","2035-08-16 00:00:00","2035-08-17 00:00:00","Día de la Restauración","public","08-16",false,null],
       ["2035-09-24","2035-09-24 00:00:00","2035-09-25 00:00:00","Nuestra Señora de las Mercedes","public","09-24",false,null],
-      ["2035-11-12","2035-11-12 00:00:00","2035-11-13 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday,thursday,friday,saturday then next monday",false,null],
+      ["2035-11-05","2035-11-05 00:00:00","2035-11-06 00:00:00","Día de la Constitución","public","11-06 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2035-12-25","2035-12-25 00:00:00","2035-12-26 00:00:00","Navidad","public","12-25",false,null]
     ]
   },

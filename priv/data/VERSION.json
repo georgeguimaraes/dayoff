@@ -1,12 +1,12 @@
 {
   "holidays": {
-    "sha": "a7f25d58254b9ffe0654786811dcebeb7fc9503e",
-    "date": "2026-11-15T17:36:56Z"
+    "sha": "6b5b748641e2d2bff590df82664b99878403b51e",
+    "date": "2026-11-29T10:47:17Z"
   },
   "parser": {
     "sha": "18ea3c676f25094cb502d50f03c3ebdeabef8da5",
     "date": "2026-11-07T14:48:12Z"
   },
-  "holidays_version": "2026-11-15",
-  "synced_at": "2026-11-16"
+  "holidays_version": "2026-11-29",
+  "synced_at": "2026-11-29"
 }
