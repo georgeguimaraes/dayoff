@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-29",
+  "version": "2026-12-05",
   "license": "CC-BY-SA-4.0",
   "holidays": {
     "AD": {
@@ -2714,7 +2714,7 @@
     "BA": {
       "names": {
         "bs": "Bosna i Hercegovina",
-        "sr": "Боснa и Херцеговина",
+        "sr": "Босна и Херцеговина",
         "hr": "Bosna i Hercegovina",
         "en": "Bosnia and Herzegovina"
       },
@@ -5523,21 +5523,21 @@
         "easter": {
           "_name": "easter",
           "name": {
-            "be": "Вялiкдзень каталiцкi"
+            "be": "Вялікдзень каталіцкі"
           },
           "type": "observance"
         },
         "orthodox": {
           "name": {
             "en": "Orthodox Easter",
-            "be": "Вялiкдзень праваслаўны"
+            "be": "Вялікдзень праваслаўны"
           },
           "type": "observance"
         },
         "orthodox +9": {
           "name": {
             "en": "Commemoration Day",
-            "be": "Радунiца"
+            "be": "Радуніца"
           }
         },
         "03-08": {
@@ -5549,7 +5549,7 @@
         "05-09": {
           "name": {
             "en": "Victory Day",
-            "be": "Дзень Перамогi"
+            "be": "Дзень Перамогі"
           }
         },
         "07-03": {
@@ -5569,7 +5569,7 @@
         "12-25": {
           "_name": "12-25",
           "name": {
-            "be": "Каляды каталiцкiя"
+            "be": "Каляды каталіцкія"
           }
         }
       }
@@ -11265,22 +11265,55 @@
           "name": "Cantabria",
           "days": {
             "easter -3": {
-              "_name": "easter -3"
+              "_name": "easter -3",
+              "disable": [
+                "2018-03-29"
+              ]
             },
-            "06-28": {
+            "07-28": {
               "name": "Día de las Instituciones de Cantabria"
             },
             "09-15": {
               "name": "La Bien Aparecida"
             },
             "substitutes 09-15 if Sunday then next Monday": {
-              "name": "La Bien Aparecida"
+              "name": "La Bien Aparecida",
+              "disable": [
+                "2019-09-16",
+                "2024-09-16"
+              ]
             },
             "substitutes 12-06 if sunday then next monday": {
               "substitute": true,
               "name": {
                 "es": "Día de la Constitución Española"
+              },
+              "disable": [
+                "2020-12-07"
+              ]
+            },
+            "2019-04-22": {
+              "_name": "easter 1"
+            },
+            "2020-04-13": {
+              "_name": "easter 1"
+            },
+            "2024-04-01": {
+              "_name": "easter 1"
+            },
+            "2019-07-25": {
+              "name": {
+                "es": "Santiago Apóstol"
               }
+            },
+            "2024-07-25": {
+              "name": {
+                "es": "Santiago Apóstol"
+              }
+            },
+            "2019-12-09": {
+              "substitute": true,
+              "_name": "12-08"
             }
           }
         },
@@ -11626,7 +11659,10 @@
           "name": "Murcia Region",
           "days": {
             "03-19": {
-              "_name": "03-19"
+              "_name": "03-19",
+              "disable": [
+                "2022-03-19"
+              ]
             },
             "easter -3": {
               "_name": "easter -3"
@@ -11640,6 +11676,29 @@
               "name": {
                 "es": "Día de la Constitución Española"
               }
+            },
+            "06-09": {
+              "name": {
+                "es": "Día de la Región de Murcia"
+              },
+              "disable": [
+                "2019-06-09"
+              ],
+              "enable": [
+                "2019-06-10"
+              ]
+            },
+            "2019-01-07": {
+              "substitute": true,
+              "_name": "01-06"
+            },
+            "2023-01-02": {
+              "substitute": true,
+              "_name": "01-01"
+            },
+            "2024-12-09": {
+              "substitute": true,
+              "_name": "12-08"
             }
           }
         },
@@ -11787,7 +11846,26 @@
               "name": {
                 "es": "San Juan",
                 "ca": "Sant Joan"
+              },
+              "disable": [
+                "2027-06-24"
+              ]
+            },
+            "10-09": {
+              "name": {
+                "es": "Día de la Comunitat Valenciana",
+                "ca": "Dia de la Comunitat Valenciana"
               }
+            },
+            "substitutes 12-25 if sunday then next monday": {
+              "substitute": true,
+              "_name": "12-25",
+              "disable": [
+                "2022-12-26"
+              ]
+            },
+            "2022-04-14": {
+              "_name": "easter -3"
             }
           }
         }
@@ -14735,7 +14813,15 @@
         },
         "12-24": {
           "_name": "12-24",
-          "type": "optional"
+          "type": "optional",
+          "active": [
+            {
+              "to": "2024-01-01"
+            }
+          ]
+        },
+        "12-24 since 2026": {
+          "_name": "12-24"
         },
         "12-25": {
           "_name": "12-25",
@@ -14818,6 +14904,70 @@
             "en": "Winter school holiday"
           },
           "type": "school"
+        },
+        "2022-03-14": {
+          "_name": "Bridge Day",
+          "name": {
+            "hu": "Pihenőnap"
+          },
+          "type": "bank"
+        },
+        "2022-10-31": {
+          "_name": "Bridge Day",
+          "name": {
+            "hu": "Pihenőnap"
+          },
+          "type": "bank"
+        },
+        "2024-08-19": {
+          "_name": "Bridge Day",
+          "name": {
+            "hu": "Pihenőnap"
+          },
+          "type": "bank"
+        },
+        "2024-12-24": {
+          "_name": "12-24",
+          "type": "bank"
+        },
+        "2024-12-27": {
+          "_name": "Bridge Day",
+          "name": {
+            "hu": "Pihenőnap"
+          },
+          "type": "bank"
+        },
+        "2025-05-02": {
+          "_name": "Bridge Day",
+          "name": {
+            "hu": "Pihenőnap"
+          },
+          "type": "bank"
+        },
+        "2025-10-24": {
+          "_name": "Bridge Day",
+          "name": {
+            "hu": "Pihenőnap"
+          },
+          "type": "bank"
+        },
+        "2025-12-24": {
+          "_name": "12-24",
+          "type": "bank"
+        },
+        "2026-01-02": {
+          "_name": "Bridge Day",
+          "name": {
+            "hu": "Pihenőnap"
+          },
+          "type": "bank"
+        },
+        "2026-08-21": {
+          "_name": "Bridge Day",
+          "name": {
+            "hu": "Pihenőnap"
+          },
+          "type": "bank"
         }
       }
     },
@@ -17752,17 +17902,23 @@
             }
           ]
         },
-        "korean 4-0-8": {
+        "korean 4-0-8 prior to 2018": {
           "name": {
             "en": "Buddha’s Birthday",
             "ko": "석가탄신일"
+          }
+        },
+        "korean 4-0-8 since 2018": {
+          "name": {
+            "en": "Buddha’s Birthday",
+            "ko": "부처님오신날"
           }
         },
         "substitutes korean 4-0-8 if Saturday,Sunday then next Monday": {
           "substitute": true,
           "name": {
             "en": "Buddha’s Birthday",
-            "ko": "석가탄신일"
+            "ko": "부처님오신날"
           },
           "active": [
             {
@@ -26122,15 +26278,25 @@
             "2023-04-21",
             "2024-04-09",
             "2025-03-30",
-            "2026-03-20"
+            "2026-03-20",
+            "2027-03-09",
+            "2028-02-26"
           ],
           "enable": [
             "2022-05-03",
             "2023-04-22",
             "2024-04-10",
             "2025-03-31",
-            "2026-03-21"
+            "2026-03-21",
+            "2027-03-10",
+            "2028-02-27"
           ]
+        },
+        "2028-02-28": {
+          "substitute": true,
+          "name": {
+            "en": "Hari Raya Puasa"
+          }
         },
         "10 Dhu al-Hijjah": {
           "_name": "10 Dhu al-Hijjah",
@@ -26141,13 +26307,15 @@
             "2022-07-09",
             "2023-06-28",
             "2024-06-16",
-            "2025-06-06"
+            "2025-06-06",
+            "2027-05-16"
           ],
           "enable": [
             "2022-07-10",
             "2023-06-29",
             "2024-06-17",
-            "2025-06-07"
+            "2025-06-07",
+            "2027-05-17"
           ]
         },
         "2001-05-07": {
@@ -26239,6 +26407,23 @@
         "2026-06-01": {
           "substitute": true,
           "_name": "Vesak"
+        },
+        "chinese 4-0-15": {
+          "_name": "Vesak",
+          "active": [
+            {
+              "from": "2027-01-01"
+            }
+          ]
+        },
+        "substitutes chinese 4-0-15 if sunday then next monday": {
+          "substitute": true,
+          "_name": "Vesak",
+          "active": [
+            {
+              "from": "2027-01-01"
+            }
+          ]
         },
         "2000-10-26": {
           "_name": "Deepavali"
@@ -26340,7 +26525,7 @@
         "2027-10-28": {
           "_name": "Deepavali"
         },
-        "2028-11-15": {
+        "2028-10-17": {
           "_name": "Deepavali"
         },
         "2029-11-05": {
@@ -32531,7 +32716,7 @@
       "name": {
         "en": "International Women’s Day",
         "az": "Qadınlar günü",
-        "be": "Мiжнародны жаночы дзень",
+        "be": "Міжнародны жаночы дзень",
         "bg": "Ден на жената",
         "de": "Internationaler Frauentag",
         "fr": "Journée internationale des femmes",
@@ -33596,7 +33781,7 @@
       "name": {
         "en": "Independence Day",
         "ar": "عيد الاستقلال",
-        "be": "Дзень Незалежнасцi",
+        "be": "Дзень Незалежнасці",
         "bg": "Ден на независимостта",
         "bs": "Dan nezavisnosti",
         "de": "Unabhängigkeitstag",
