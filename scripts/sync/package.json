@@ -10,7 +10,7 @@
     "astronomia": "4.3.0",
     "date-chinese": "2.2.1",
     "date-holidays-parser": "3.4.7",
-    "js-yaml": "5.5.0",
+    "js-yaml": "5.5.1",
     "moment-timezone": "0.6.6"
   }
 }
