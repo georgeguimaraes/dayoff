@@ -392,6 +392,7 @@
       ["2026-07-10","2026-07-10 00:00:00","2026-07-11 00:00:00","Día no laborable con fines turísticos","optional","2026-07-10",false,null],
       ["2026-08-17","2026-08-17 00:00:00","2026-08-18 00:00:00","Paso a la Inmortalidad del General José de San Martín","public","08-17 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2026-10-12","2026-10-12 00:00:00","2026-10-13 00:00:00","Día del Respeto a la Diversidad Cultural","public","10-12 if tuesday,wednesday then previous monday if thursday,friday then next monday #2",false,null],
+      ["2026-11-09","2026-11-09 00:00:00","2026-11-10 00:00:00","Visita del Papa León XIV","public","2026-11-09",false,null],
       ["2026-11-23","2026-11-23 00:00:00","2026-11-24 00:00:00","Día de la Soberanía Nacional","public","11-20 if tuesday,wednesday then previous monday if thursday,friday then next monday",false,null],
       ["2026-12-07","2026-12-07 00:00:00","2026-12-08 00:00:00","Día no laborable con fines turísticos","optional","2026-12-07",false,null],
       ["2026-12-08","2026-12-08 00:00:00","2026-12-09 00:00:00","Inmaculada Concepción de María","public","12-08",false,null],

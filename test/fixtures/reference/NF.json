@@ -24,7 +24,7 @@
     ],
     "2011": [
       ["2011-01-01","2011-01-01 00:00:00","2011-01-02 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
-      ["2011-01-03","2011-01-03 00:00:00","2011-01-04 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
+      ["2011-01-03","2011-01-03 00:00:00","2011-01-04 00:00:00","New Year’s Day (substitute day)","public","01-01 and if saturday,sunday then next monday",true,null],
       ["2011-01-26","2011-01-26 00:00:00","2011-01-27 00:00:00","Australia Day","public","01-26 if saturday,sunday then next monday",false,null],
       ["2011-03-06","2011-03-06 00:00:00","2011-03-07 00:00:00","Foundation Day","public","03-06 and if saturday,sunday then next monday",false,null],
       ["2011-03-07","2011-03-07 00:00:00","2011-03-08 00:00:00","Foundation Day","public","03-06 and if saturday,sunday then next monday",false,null],
@@ -43,7 +43,7 @@
     ],
     "2012": [
       ["2012-01-01","2012-01-01 00:00:00","2012-01-02 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
-      ["2012-01-02","2012-01-02 00:00:00","2012-01-03 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
+      ["2012-01-02","2012-01-02 00:00:00","2012-01-03 00:00:00","New Year’s Day (substitute day)","public","01-01 and if saturday,sunday then next monday",true,null],
       ["2012-01-26","2012-01-26 00:00:00","2012-01-27 00:00:00","Australia Day","public","01-26 if saturday,sunday then next monday",false,null],
       ["2012-03-06","2012-03-06 00:00:00","2012-03-07 00:00:00","Foundation Day","public","03-06 and if saturday,sunday then next monday",false,null],
       ["2012-04-06","2012-04-06 00:00:00","2012-04-07 00:00:00","Good Friday","public","easter -2",false,null],
@@ -127,7 +127,7 @@
     ],
     "2017": [
       ["2017-01-01","2017-01-01 00:00:00","2017-01-02 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
-      ["2017-01-02","2017-01-02 00:00:00","2017-01-03 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
+      ["2017-01-02","2017-01-02 00:00:00","2017-01-03 00:00:00","New Year’s Day (substitute day)","public","01-01 and if saturday,sunday then next monday",true,null],
       ["2017-01-26","2017-01-26 00:00:00","2017-01-27 00:00:00","Australia Day","public","01-26 if saturday,sunday then next monday",false,null],
       ["2017-03-06","2017-03-06 00:00:00","2017-03-07 00:00:00","Foundation Day","public","03-06 and if saturday,sunday then next monday",false,null],
       ["2017-04-14","2017-04-14 00:00:00","2017-04-15 00:00:00","Good Friday","public","easter -2",false,null],
@@ -212,7 +212,7 @@
     ],
     "2022": [
       ["2022-01-01","2022-01-01 00:00:00","2022-01-02 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
-      ["2022-01-03","2022-01-03 00:00:00","2022-01-04 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
+      ["2022-01-03","2022-01-03 00:00:00","2022-01-04 00:00:00","New Year’s Day (substitute day)","public","01-01 and if saturday,sunday then next monday",true,null],
       ["2022-01-26","2022-01-26 00:00:00","2022-01-27 00:00:00","Australia Day","public","01-26 if saturday,sunday then next monday",false,null],
       ["2022-03-06","2022-03-06 00:00:00","2022-03-07 00:00:00","Foundation Day","public","03-06 and if saturday,sunday then next monday",false,null],
       ["2022-03-07","2022-03-07 00:00:00","2022-03-08 00:00:00","Foundation Day","public","03-06 and if saturday,sunday then next monday",false,null],
@@ -232,7 +232,7 @@
     ],
     "2023": [
       ["2023-01-01","2023-01-01 00:00:00","2023-01-02 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
-      ["2023-01-02","2023-01-02 00:00:00","2023-01-03 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
+      ["2023-01-02","2023-01-02 00:00:00","2023-01-03 00:00:00","New Year’s Day (substitute day)","public","01-01 and if saturday,sunday then next monday",true,null],
       ["2023-01-26","2023-01-26 00:00:00","2023-01-27 00:00:00","Australia Day","public","01-26 if saturday,sunday then next monday",false,null],
       ["2023-03-06","2023-03-06 00:00:00","2023-03-07 00:00:00","Foundation Day","public","03-06 and if saturday,sunday then next monday",false,null],
       ["2023-04-07","2023-04-07 00:00:00","2023-04-08 00:00:00","Good Friday","public","easter -2",false,null],
@@ -317,7 +317,7 @@
     ],
     "2028": [
       ["2028-01-01","2028-01-01 00:00:00","2028-01-02 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
-      ["2028-01-03","2028-01-03 00:00:00","2028-01-04 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
+      ["2028-01-03","2028-01-03 00:00:00","2028-01-04 00:00:00","New Year’s Day (substitute day)","public","01-01 and if saturday,sunday then next monday",true,null],
       ["2028-01-26","2028-01-26 00:00:00","2028-01-27 00:00:00","Australia Day","public","01-26 if saturday,sunday then next monday",false,null],
       ["2028-03-06","2028-03-06 00:00:00","2028-03-07 00:00:00","Foundation Day","public","03-06 and if saturday,sunday then next monday",false,null],
       ["2028-04-14","2028-04-14 00:00:00","2028-04-15 00:00:00","Good Friday","public","easter -2",false,null],
@@ -401,7 +401,7 @@
     ],
     "2033": [
       ["2033-01-01","2033-01-01 00:00:00","2033-01-02 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
-      ["2033-01-03","2033-01-03 00:00:00","2033-01-04 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
+      ["2033-01-03","2033-01-03 00:00:00","2033-01-04 00:00:00","New Year’s Day (substitute day)","public","01-01 and if saturday,sunday then next monday",true,null],
       ["2033-01-26","2033-01-26 00:00:00","2033-01-27 00:00:00","Australia Day","public","01-26 if saturday,sunday then next monday",false,null],
       ["2033-03-06","2033-03-06 00:00:00","2033-03-07 00:00:00","Foundation Day","public","03-06 and if saturday,sunday then next monday",false,null],
       ["2033-03-07","2033-03-07 00:00:00","2033-03-08 00:00:00","Foundation Day","public","03-06 and if saturday,sunday then next monday",false,null],
@@ -420,7 +420,7 @@
     ],
     "2034": [
       ["2034-01-01","2034-01-01 00:00:00","2034-01-02 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
-      ["2034-01-02","2034-01-02 00:00:00","2034-01-03 00:00:00","New Year’s Day","public","01-01 and if saturday,sunday then next monday",false,null],
+      ["2034-01-02","2034-01-02 00:00:00","2034-01-03 00:00:00","New Year’s Day (substitute day)","public","01-01 and if saturday,sunday then next monday",true,null],
       ["2034-01-26","2034-01-26 00:00:00","2034-01-27 00:00:00","Australia Day","public","01-26 if saturday,sunday then next monday",false,null],
       ["2034-03-06","2034-03-06 00:00:00","2034-03-07 00:00:00","Foundation Day","public","03-06 and if saturday,sunday then next monday",false,null],
       ["2034-04-07","2034-04-07 00:00:00","2034-04-08 00:00:00","Good Friday","public","easter -2",false,null],

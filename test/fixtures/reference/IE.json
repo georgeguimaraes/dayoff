@@ -194,6 +194,7 @@
     "2022": [
       ["2022-01-01","2022-01-01 00:00:00","2022-01-02 00:00:00","New Year’s Day","public","01-01",false,null],
       ["2022-03-17","2022-03-17 00:00:00","2022-03-18 00:00:00","St. Patrick’s Day","public","03-17",false,null],
+      ["2022-03-18","2022-03-18 00:00:00","2022-03-19 00:00:00","Day of Remembrance and Recognition","public","2022-03-18",false,null],
       ["2022-03-27","2022-03-27 00:00:00","2022-03-28 00:00:00","Mother’s Day","observance","easter -21",false,null],
       ["2022-04-15","2022-04-15 00:00:00","2022-04-16 00:00:00","Good Friday","bank","easter -2",false,null],
       ["2022-04-17","2022-04-17 00:00:00","2022-04-18 00:00:00","Easter Sunday","observance","easter",false,null],

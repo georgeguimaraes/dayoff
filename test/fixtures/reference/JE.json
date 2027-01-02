@@ -26,6 +26,7 @@
       ["2011-04-22","2011-04-22 00:00:00","2011-04-23 00:00:00","Good Friday","public","easter -2",false,null],
       ["2011-04-24","2011-04-24 00:00:00","2011-04-25 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2011-04-25","2011-04-25 00:00:00","2011-04-26 00:00:00","Easter Monday","public","easter 1",false,null],
+      ["2011-04-29","2011-04-29 00:00:00","2011-04-30 00:00:00","Royal Wedding","public","2011-04-29",false,null],
       ["2011-05-02","2011-05-02 00:00:00","2011-05-03 00:00:00","Early May bank holiday","public","1st monday in May",false,null],
       ["2011-05-09","2011-05-09 00:00:00","2011-05-10 00:00:00","Liberation Day","public","05-09",false,null],
       ["2011-05-30","2011-05-30 00:00:00","2011-05-31 00:00:00","Spring Bank Holiday","public","1st monday before 06-01",false,null],

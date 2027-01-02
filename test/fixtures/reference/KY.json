@@ -12,8 +12,11 @@
       ["2010-04-05","2010-04-05 00:00:00","2010-04-06 00:00:00","Easter Monday","public","easter 1",false,null],
       ["2010-05-17","2010-05-17 00:00:00","2010-05-18 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2010-07-05","2010-07-05 00:00:00","2010-07-06 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2010-11-15","2010-11-15 00:00:00","2010-11-16 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2010-12-25","2010-12-25 00:00:00","2010-12-26 00:00:00","Christmas Day","public","12-25",false,null],
-      ["2010-12-26","2010-12-26 00:00:00","2010-12-27 00:00:00","Boxing Day","public","12-26",false,null]
+      ["2010-12-26","2010-12-26 00:00:00","2010-12-27 00:00:00","Boxing Day","public","12-26",false,null],
+      ["2010-12-27","2010-12-27 00:00:00","2010-12-28 00:00:00","Christmas Day (substitute day)","public","substitutes 12-25 if saturday then next monday if sunday then next tuesday",true,null],
+      ["2010-12-28","2010-12-28 00:00:00","2010-12-29 00:00:00","Boxing Day (substitute day)","public","substitutes 12-26 if saturday then next monday if sunday then next tuesday",true,null]
     ],
     "2011": [
       ["2011-01-01","2011-01-01 00:00:00","2011-01-02 00:00:00","New Year’s Day","public","01-01 and if Saturday, Sunday then next Monday",false,null],
@@ -25,8 +28,10 @@
       ["2011-04-25","2011-04-25 00:00:00","2011-04-26 00:00:00","Easter Monday","public","easter 1",false,null],
       ["2011-05-16","2011-05-16 00:00:00","2011-05-17 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2011-07-04","2011-07-04 00:00:00","2011-07-05 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2011-11-14","2011-11-14 00:00:00","2011-11-15 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2011-12-25","2011-12-25 00:00:00","2011-12-26 00:00:00","Christmas Day","public","12-25",false,null],
-      ["2011-12-26","2011-12-26 00:00:00","2011-12-27 00:00:00","Boxing Day","public","12-26",false,null]
+      ["2011-12-26","2011-12-26 00:00:00","2011-12-27 00:00:00","Boxing Day","public","12-26",false,null],
+      ["2011-12-27","2011-12-27 00:00:00","2011-12-28 00:00:00","Christmas Day (substitute day)","public","substitutes 12-25 if saturday then next monday if sunday then next tuesday",true,null]
     ],
     "2012": [
       ["2012-01-01","2012-01-01 00:00:00","2012-01-02 00:00:00","New Year’s Day","public","01-01 and if Saturday, Sunday then next Monday",false,null],
@@ -38,6 +43,7 @@
       ["2012-04-09","2012-04-09 00:00:00","2012-04-10 00:00:00","Easter Monday","public","easter 1",false,null],
       ["2012-05-21","2012-05-21 00:00:00","2012-05-22 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2012-07-02","2012-07-02 00:00:00","2012-07-03 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2012-11-12","2012-11-12 00:00:00","2012-11-13 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2012-12-25","2012-12-25 00:00:00","2012-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2012-12-26","2012-12-26 00:00:00","2012-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ],
@@ -50,6 +56,7 @@
       ["2013-04-01","2013-04-01 00:00:00","2013-04-02 00:00:00","Easter Monday","public","easter 1",false,null],
       ["2013-05-20","2013-05-20 00:00:00","2013-05-21 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2013-07-01","2013-07-01 00:00:00","2013-07-02 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2013-11-11","2013-11-11 00:00:00","2013-11-12 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2013-12-25","2013-12-25 00:00:00","2013-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2013-12-26","2013-12-26 00:00:00","2013-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ],
@@ -62,6 +69,7 @@
       ["2014-04-21","2014-04-21 00:00:00","2014-04-22 00:00:00","Easter Monday","public","easter 1",false,null],
       ["2014-05-19","2014-05-19 00:00:00","2014-05-20 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2014-07-07","2014-07-07 00:00:00","2014-07-08 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2014-11-10","2014-11-10 00:00:00","2014-11-11 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2014-12-25","2014-12-25 00:00:00","2014-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2014-12-26","2014-12-26 00:00:00","2014-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ],
@@ -73,9 +81,12 @@
       ["2015-04-05","2015-04-05 00:00:00","2015-04-06 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2015-04-06","2015-04-06 00:00:00","2015-04-07 00:00:00","Easter Monday","public","easter 1",false,null],
       ["2015-05-18","2015-05-18 00:00:00","2015-05-19 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
+      ["2015-06-15","2015-06-15 00:00:00","2015-06-16 00:00:00","Queen’s Birthday","public","2015-06-15",false,null],
       ["2015-07-06","2015-07-06 00:00:00","2015-07-07 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2015-11-09","2015-11-09 00:00:00","2015-11-10 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2015-12-25","2015-12-25 00:00:00","2015-12-26 00:00:00","Christmas Day","public","12-25",false,null],
-      ["2015-12-26","2015-12-26 00:00:00","2015-12-27 00:00:00","Boxing Day","public","12-26",false,null]
+      ["2015-12-26","2015-12-26 00:00:00","2015-12-27 00:00:00","Boxing Day","public","12-26",false,null],
+      ["2015-12-28","2015-12-28 00:00:00","2015-12-29 00:00:00","Boxing Day (substitute day)","public","substitutes 12-26 if saturday then next monday if sunday then next tuesday",true,null]
     ],
     "2016": [
       ["2016-01-01","2016-01-01 00:00:00","2016-01-02 00:00:00","New Year’s Day","public","01-01 and if Saturday, Sunday then next Monday",false,null],
@@ -87,8 +98,10 @@
       ["2016-05-16","2016-05-16 00:00:00","2016-05-17 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2016-06-13","2016-06-13 00:00:00","2016-06-14 00:00:00","Queen’s Birthday","public","2016-06-13",false,null],
       ["2016-07-04","2016-07-04 00:00:00","2016-07-05 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2016-11-14","2016-11-14 00:00:00","2016-11-15 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2016-12-25","2016-12-25 00:00:00","2016-12-26 00:00:00","Christmas Day","public","12-25",false,null],
-      ["2016-12-26","2016-12-26 00:00:00","2016-12-27 00:00:00","Boxing Day","public","12-26",false,null]
+      ["2016-12-26","2016-12-26 00:00:00","2016-12-27 00:00:00","Boxing Day","public","12-26",false,null],
+      ["2016-12-27","2016-12-27 00:00:00","2016-12-28 00:00:00","Christmas Day (substitute day)","public","substitutes 12-25 if saturday then next monday if sunday then next tuesday",true,null]
     ],
     "2017": [
       ["2017-01-01","2017-01-01 00:00:00","2017-01-02 00:00:00","New Year’s Day","public","01-01 and if Saturday, Sunday then next Monday",false,null],
@@ -102,6 +115,7 @@
       ["2017-05-24","2017-05-24 00:00:00","2017-05-25 00:00:00","General Election Day","public","2017-05-24",false,null],
       ["2017-06-19","2017-06-19 00:00:00","2017-06-20 00:00:00","Queen’s Birthday","public","2017-06-19",false,null],
       ["2017-07-03","2017-07-03 00:00:00","2017-07-04 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2017-11-13","2017-11-13 00:00:00","2017-11-14 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2017-12-25","2017-12-25 00:00:00","2017-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2017-12-26","2017-12-26 00:00:00","2017-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ],
@@ -115,6 +129,7 @@
       ["2018-05-21","2018-05-21 00:00:00","2018-05-22 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2018-06-11","2018-06-11 00:00:00","2018-06-12 00:00:00","Queen’s Birthday","public","2018-06-11",false,null],
       ["2018-07-02","2018-07-02 00:00:00","2018-07-03 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2018-11-12","2018-11-12 00:00:00","2018-11-13 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2018-12-25","2018-12-25 00:00:00","2018-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2018-12-26","2018-12-26 00:00:00","2018-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ],
@@ -128,6 +143,7 @@
       ["2019-05-20","2019-05-20 00:00:00","2019-05-21 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2019-06-10","2019-06-10 00:00:00","2019-06-11 00:00:00","Queen’s Birthday","public","2019-06-10",false,null],
       ["2019-07-01","2019-07-01 00:00:00","2019-07-02 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2019-11-11","2019-11-11 00:00:00","2019-11-12 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2019-12-25","2019-12-25 00:00:00","2019-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2019-12-26","2019-12-26 00:00:00","2019-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ],
@@ -141,8 +157,10 @@
       ["2020-05-18","2020-05-18 00:00:00","2020-05-19 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2020-06-15","2020-06-15 00:00:00","2020-06-16 00:00:00","Queen’s Birthday","public","2020-06-15",false,null],
       ["2020-07-06","2020-07-06 00:00:00","2020-07-07 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2020-11-09","2020-11-09 00:00:00","2020-11-10 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2020-12-25","2020-12-25 00:00:00","2020-12-26 00:00:00","Christmas Day","public","12-25",false,null],
-      ["2020-12-26","2020-12-26 00:00:00","2020-12-27 00:00:00","Boxing Day","public","12-26",false,null]
+      ["2020-12-26","2020-12-26 00:00:00","2020-12-27 00:00:00","Boxing Day","public","12-26",false,null],
+      ["2020-12-28","2020-12-28 00:00:00","2020-12-29 00:00:00","Boxing Day (substitute day)","public","substitutes 12-26 if saturday then next monday if sunday then next tuesday",true,null]
     ],
     "2021": [
       ["2021-01-01","2021-01-01 00:00:00","2021-01-02 00:00:00","New Year’s Day","public","01-01 and if Saturday, Sunday then next Monday",false,null],
@@ -155,8 +173,11 @@
       ["2021-05-17","2021-05-17 00:00:00","2021-05-18 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2021-06-14","2021-06-14 00:00:00","2021-06-15 00:00:00","Queen’s Birthday","public","2021-06-14",false,null],
       ["2021-07-05","2021-07-05 00:00:00","2021-07-06 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2021-11-15","2021-11-15 00:00:00","2021-11-16 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2021-12-25","2021-12-25 00:00:00","2021-12-26 00:00:00","Christmas Day","public","12-25",false,null],
-      ["2021-12-26","2021-12-26 00:00:00","2021-12-27 00:00:00","Boxing Day","public","12-26",false,null]
+      ["2021-12-26","2021-12-26 00:00:00","2021-12-27 00:00:00","Boxing Day","public","12-26",false,null],
+      ["2021-12-27","2021-12-27 00:00:00","2021-12-28 00:00:00","Christmas Day (substitute day)","public","substitutes 12-25 if saturday then next monday if sunday then next tuesday",true,null],
+      ["2021-12-28","2021-12-28 00:00:00","2021-12-29 00:00:00","Boxing Day (substitute day)","public","substitutes 12-26 if saturday then next monday if sunday then next tuesday",true,null]
     ],
     "2022": [
       ["2022-01-01","2022-01-01 00:00:00","2022-01-02 00:00:00","New Year’s Day","public","01-01 and if Saturday, Sunday then next Monday",false,null],
@@ -169,8 +190,10 @@
       ["2022-05-16","2022-05-16 00:00:00","2022-05-17 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2022-06-20","2022-06-20 00:00:00","2022-06-21 00:00:00","Queen’s Birthday","public","2022-06-20",false,null],
       ["2022-07-04","2022-07-04 00:00:00","2022-07-05 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2022-11-14","2022-11-14 00:00:00","2022-11-15 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2022-12-25","2022-12-25 00:00:00","2022-12-26 00:00:00","Christmas Day","public","12-25",false,null],
-      ["2022-12-26","2022-12-26 00:00:00","2022-12-27 00:00:00","Boxing Day","public","12-26",false,null]
+      ["2022-12-26","2022-12-26 00:00:00","2022-12-27 00:00:00","Boxing Day","public","12-26",false,null],
+      ["2022-12-27","2022-12-27 00:00:00","2022-12-28 00:00:00","Christmas Day (substitute day)","public","substitutes 12-25 if saturday then next monday if sunday then next tuesday",true,null]
     ],
     "2023": [
       ["2023-01-01","2023-01-01 00:00:00","2023-01-02 00:00:00","New Year’s Day","public","01-01 and if Saturday, Sunday then next Monday",false,null],
@@ -180,9 +203,11 @@
       ["2023-04-07","2023-04-07 00:00:00","2023-04-08 00:00:00","Good Friday","public","easter -2",false,null],
       ["2023-04-09","2023-04-09 00:00:00","2023-04-10 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2023-04-10","2023-04-10 00:00:00","2023-04-11 00:00:00","Easter Monday","public","easter 1",false,null],
+      ["2023-05-08","2023-05-08 00:00:00","2023-05-09 00:00:00","King Charles III’s Coronation","public","2023-05-08",false,null],
       ["2023-05-15","2023-05-15 00:00:00","2023-05-16 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
-      ["2023-06-19","2023-06-19 00:00:00","2023-06-20 00:00:00","Queen’s Birthday","public","2023-06-19",false,null],
+      ["2023-06-19","2023-06-19 00:00:00","2023-06-20 00:00:00","King’s Birthday","public","2023-06-19",false,null],
       ["2023-07-03","2023-07-03 00:00:00","2023-07-04 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2023-11-13","2023-11-13 00:00:00","2023-11-14 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2023-12-25","2023-12-25 00:00:00","2023-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2023-12-26","2023-12-26 00:00:00","2023-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ],
@@ -193,9 +218,11 @@
       ["2024-03-29","2024-03-29 00:00:00","2024-03-30 00:00:00","Good Friday","public","easter -2",false,null],
       ["2024-03-31","2024-03-31 00:00:00","2024-04-01 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2024-04-01","2024-04-01 00:00:00","2024-04-02 00:00:00","Easter Monday","public","easter 1",false,null],
+      ["2024-05-06","2024-05-06 00:00:00","2024-05-07 00:00:00","Emancipation Day","public","1st Monday in May",false,null],
       ["2024-05-20","2024-05-20 00:00:00","2024-05-21 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
-      ["2024-06-17","2024-06-17 00:00:00","2024-06-18 00:00:00","Queen’s Birthday","public","2024-06-17",false,null],
+      ["2024-06-17","2024-06-17 00:00:00","2024-06-18 00:00:00","King’s Birthday","public","2024-06-17",false,null],
       ["2024-07-01","2024-07-01 00:00:00","2024-07-02 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2024-11-11","2024-11-11 00:00:00","2024-11-12 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2024-12-25","2024-12-25 00:00:00","2024-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2024-12-26","2024-12-26 00:00:00","2024-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ],
@@ -206,9 +233,12 @@
       ["2025-04-18","2025-04-18 00:00:00","2025-04-19 00:00:00","Good Friday","public","easter -2",false,null],
       ["2025-04-20","2025-04-20 00:00:00","2025-04-21 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2025-04-21","2025-04-21 00:00:00","2025-04-22 00:00:00","Easter Monday","public","easter 1",false,null],
+      ["2025-04-30","2025-04-30 00:00:00","2025-05-01 00:00:00","General Election Day","public","2025-04-30",false,null],
+      ["2025-05-05","2025-05-05 00:00:00","2025-05-06 00:00:00","Emancipation Day","public","1st Monday in May",false,null],
       ["2025-05-19","2025-05-19 00:00:00","2025-05-20 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
-      ["2025-06-16","2025-06-16 00:00:00","2025-06-17 00:00:00","Queen’s Birthday","public","2025-06-16",false,null],
+      ["2025-06-23","2025-06-23 00:00:00","2025-06-24 00:00:00","King’s Birthday","public","2025-06-23",false,null],
       ["2025-07-07","2025-07-07 00:00:00","2025-07-08 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2025-11-10","2025-11-10 00:00:00","2025-11-11 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2025-12-25","2025-12-25 00:00:00","2025-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2025-12-26","2025-12-26 00:00:00","2025-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ],
@@ -219,11 +249,14 @@
       ["2026-04-03","2026-04-03 00:00:00","2026-04-04 00:00:00","Good Friday","public","easter -2",false,null],
       ["2026-04-05","2026-04-05 00:00:00","2026-04-06 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2026-04-06","2026-04-06 00:00:00","2026-04-07 00:00:00","Easter Monday","public","easter 1",false,null],
+      ["2026-05-04","2026-05-04 00:00:00","2026-05-05 00:00:00","Emancipation Day","public","1st Monday in May",false,null],
       ["2026-05-18","2026-05-18 00:00:00","2026-05-19 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
-      ["2026-06-15","2026-06-15 00:00:00","2026-06-16 00:00:00","Queen’s Birthday","public","2026-06-15",false,null],
+      ["2026-06-15","2026-06-15 00:00:00","2026-06-16 00:00:00","King’s Birthday","public","2026-06-15",false,null],
       ["2026-07-06","2026-07-06 00:00:00","2026-07-07 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2026-11-09","2026-11-09 00:00:00","2026-11-10 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2026-12-25","2026-12-25 00:00:00","2026-12-26 00:00:00","Christmas Day","public","12-25",false,null],
-      ["2026-12-26","2026-12-26 00:00:00","2026-12-27 00:00:00","Boxing Day","public","12-26",false,null]
+      ["2026-12-26","2026-12-26 00:00:00","2026-12-27 00:00:00","Boxing Day","public","12-26",false,null],
+      ["2026-12-28","2026-12-28 00:00:00","2026-12-29 00:00:00","Boxing Day (substitute day)","public","substitutes 12-26 if saturday then next monday if sunday then next tuesday",true,null]
     ],
     "2027": [
       ["2027-01-01","2027-01-01 00:00:00","2027-01-02 00:00:00","New Year’s Day","public","01-01 and if Saturday, Sunday then next Monday",false,null],
@@ -232,10 +265,15 @@
       ["2027-03-26","2027-03-26 00:00:00","2027-03-27 00:00:00","Good Friday","public","easter -2",false,null],
       ["2027-03-28","2027-03-28 00:00:00","2027-03-29 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2027-03-29","2027-03-29 00:00:00","2027-03-30 00:00:00","Easter Monday","public","easter 1",false,null],
+      ["2027-05-03","2027-05-03 00:00:00","2027-05-04 00:00:00","Emancipation Day","public","1st Monday in May",false,null],
       ["2027-05-17","2027-05-17 00:00:00","2027-05-18 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2027-07-05","2027-07-05 00:00:00","2027-07-06 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2027-10-11","2027-10-11 00:00:00","2027-10-12 00:00:00","National Day of Wellness","public","2nd Monday in October",false,null],
+      ["2027-11-15","2027-11-15 00:00:00","2027-11-16 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2027-12-25","2027-12-25 00:00:00","2027-12-26 00:00:00","Christmas Day","public","12-25",false,null],
-      ["2027-12-26","2027-12-26 00:00:00","2027-12-27 00:00:00","Boxing Day","public","12-26",false,null]
+      ["2027-12-26","2027-12-26 00:00:00","2027-12-27 00:00:00","Boxing Day","public","12-26",false,null],
+      ["2027-12-27","2027-12-27 00:00:00","2027-12-28 00:00:00","Christmas Day (substitute day)","public","substitutes 12-25 if saturday then next monday if sunday then next tuesday",true,null],
+      ["2027-12-28","2027-12-28 00:00:00","2027-12-29 00:00:00","Boxing Day (substitute day)","public","substitutes 12-26 if saturday then next monday if sunday then next tuesday",true,null]
     ],
     "2028": [
       ["2028-01-01","2028-01-01 00:00:00","2028-01-02 00:00:00","New Year’s Day","public","01-01 and if Saturday, Sunday then next Monday",false,null],
@@ -245,8 +283,11 @@
       ["2028-04-14","2028-04-14 00:00:00","2028-04-15 00:00:00","Good Friday","public","easter -2",false,null],
       ["2028-04-16","2028-04-16 00:00:00","2028-04-17 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2028-04-17","2028-04-17 00:00:00","2028-04-18 00:00:00","Easter Monday","public","easter 1",false,null],
+      ["2028-05-01","2028-05-01 00:00:00","2028-05-02 00:00:00","Emancipation Day","public","1st Monday in May",false,null],
       ["2028-05-15","2028-05-15 00:00:00","2028-05-16 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2028-07-03","2028-07-03 00:00:00","2028-07-04 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2028-10-09","2028-10-09 00:00:00","2028-10-10 00:00:00","National Day of Wellness","public","2nd Monday in October",false,null],
+      ["2028-11-13","2028-11-13 00:00:00","2028-11-14 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2028-12-25","2028-12-25 00:00:00","2028-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2028-12-26","2028-12-26 00:00:00","2028-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ],
@@ -257,8 +298,11 @@
       ["2029-03-30","2029-03-30 00:00:00","2029-03-31 00:00:00","Good Friday","public","easter -2",false,null],
       ["2029-04-01","2029-04-01 00:00:00","2029-04-02 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2029-04-02","2029-04-02 00:00:00","2029-04-03 00:00:00","Easter Monday","public","easter 1",false,null],
+      ["2029-05-07","2029-05-07 00:00:00","2029-05-08 00:00:00","Emancipation Day","public","1st Monday in May",false,null],
       ["2029-05-21","2029-05-21 00:00:00","2029-05-22 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2029-07-02","2029-07-02 00:00:00","2029-07-03 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2029-10-08","2029-10-08 00:00:00","2029-10-09 00:00:00","National Day of Wellness","public","2nd Monday in October",false,null],
+      ["2029-11-12","2029-11-12 00:00:00","2029-11-13 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2029-12-25","2029-12-25 00:00:00","2029-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2029-12-26","2029-12-26 00:00:00","2029-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ],
@@ -269,8 +313,11 @@
       ["2030-04-19","2030-04-19 00:00:00","2030-04-20 00:00:00","Good Friday","public","easter -2",false,null],
       ["2030-04-21","2030-04-21 00:00:00","2030-04-22 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2030-04-22","2030-04-22 00:00:00","2030-04-23 00:00:00","Easter Monday","public","easter 1",false,null],
+      ["2030-05-06","2030-05-06 00:00:00","2030-05-07 00:00:00","Emancipation Day","public","1st Monday in May",false,null],
       ["2030-05-20","2030-05-20 00:00:00","2030-05-21 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2030-07-01","2030-07-01 00:00:00","2030-07-02 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2030-10-14","2030-10-14 00:00:00","2030-10-15 00:00:00","National Day of Wellness","public","2nd Monday in October",false,null],
+      ["2030-11-11","2030-11-11 00:00:00","2030-11-12 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2030-12-25","2030-12-25 00:00:00","2030-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2030-12-26","2030-12-26 00:00:00","2030-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ],
@@ -281,8 +328,11 @@
       ["2031-04-11","2031-04-11 00:00:00","2031-04-12 00:00:00","Good Friday","public","easter -2",false,null],
       ["2031-04-13","2031-04-13 00:00:00","2031-04-14 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2031-04-14","2031-04-14 00:00:00","2031-04-15 00:00:00","Easter Monday","public","easter 1",false,null],
+      ["2031-05-05","2031-05-05 00:00:00","2031-05-06 00:00:00","Emancipation Day","public","1st Monday in May",false,null],
       ["2031-05-19","2031-05-19 00:00:00","2031-05-20 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2031-07-07","2031-07-07 00:00:00","2031-07-08 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2031-10-13","2031-10-13 00:00:00","2031-10-14 00:00:00","National Day of Wellness","public","2nd Monday in October",false,null],
+      ["2031-11-10","2031-11-10 00:00:00","2031-11-11 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2031-12-25","2031-12-25 00:00:00","2031-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2031-12-26","2031-12-26 00:00:00","2031-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ],
@@ -293,10 +343,15 @@
       ["2032-03-26","2032-03-26 00:00:00","2032-03-27 00:00:00","Good Friday","public","easter -2",false,null],
       ["2032-03-28","2032-03-28 00:00:00","2032-03-29 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2032-03-29","2032-03-29 00:00:00","2032-03-30 00:00:00","Easter Monday","public","easter 1",false,null],
+      ["2032-05-03","2032-05-03 00:00:00","2032-05-04 00:00:00","Emancipation Day","public","1st Monday in May",false,null],
       ["2032-05-17","2032-05-17 00:00:00","2032-05-18 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2032-07-05","2032-07-05 00:00:00","2032-07-06 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2032-10-11","2032-10-11 00:00:00","2032-10-12 00:00:00","National Day of Wellness","public","2nd Monday in October",false,null],
+      ["2032-11-15","2032-11-15 00:00:00","2032-11-16 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2032-12-25","2032-12-25 00:00:00","2032-12-26 00:00:00","Christmas Day","public","12-25",false,null],
-      ["2032-12-26","2032-12-26 00:00:00","2032-12-27 00:00:00","Boxing Day","public","12-26",false,null]
+      ["2032-12-26","2032-12-26 00:00:00","2032-12-27 00:00:00","Boxing Day","public","12-26",false,null],
+      ["2032-12-27","2032-12-27 00:00:00","2032-12-28 00:00:00","Christmas Day (substitute day)","public","substitutes 12-25 if saturday then next monday if sunday then next tuesday",true,null],
+      ["2032-12-28","2032-12-28 00:00:00","2032-12-29 00:00:00","Boxing Day (substitute day)","public","substitutes 12-26 if saturday then next monday if sunday then next tuesday",true,null]
     ],
     "2033": [
       ["2033-01-01","2033-01-01 00:00:00","2033-01-02 00:00:00","New Year’s Day","public","01-01 and if Saturday, Sunday then next Monday",false,null],
@@ -306,10 +361,14 @@
       ["2033-04-15","2033-04-15 00:00:00","2033-04-16 00:00:00","Good Friday","public","easter -2",false,null],
       ["2033-04-17","2033-04-17 00:00:00","2033-04-18 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2033-04-18","2033-04-18 00:00:00","2033-04-19 00:00:00","Easter Monday","public","easter 1",false,null],
+      ["2033-05-02","2033-05-02 00:00:00","2033-05-03 00:00:00","Emancipation Day","public","1st Monday in May",false,null],
       ["2033-05-16","2033-05-16 00:00:00","2033-05-17 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2033-07-04","2033-07-04 00:00:00","2033-07-05 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2033-10-10","2033-10-10 00:00:00","2033-10-11 00:00:00","National Day of Wellness","public","2nd Monday in October",false,null],
+      ["2033-11-14","2033-11-14 00:00:00","2033-11-15 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2033-12-25","2033-12-25 00:00:00","2033-12-26 00:00:00","Christmas Day","public","12-25",false,null],
-      ["2033-12-26","2033-12-26 00:00:00","2033-12-27 00:00:00","Boxing Day","public","12-26",false,null]
+      ["2033-12-26","2033-12-26 00:00:00","2033-12-27 00:00:00","Boxing Day","public","12-26",false,null],
+      ["2033-12-27","2033-12-27 00:00:00","2033-12-28 00:00:00","Christmas Day (substitute day)","public","substitutes 12-25 if saturday then next monday if sunday then next tuesday",true,null]
     ],
     "2034": [
       ["2034-01-01","2034-01-01 00:00:00","2034-01-02 00:00:00","New Year’s Day","public","01-01 and if Saturday, Sunday then next Monday",false,null],
@@ -319,8 +378,11 @@
       ["2034-04-07","2034-04-07 00:00:00","2034-04-08 00:00:00","Good Friday","public","easter -2",false,null],
       ["2034-04-09","2034-04-09 00:00:00","2034-04-10 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2034-04-10","2034-04-10 00:00:00","2034-04-11 00:00:00","Easter Monday","public","easter 1",false,null],
+      ["2034-05-01","2034-05-01 00:00:00","2034-05-02 00:00:00","Emancipation Day","public","1st Monday in May",false,null],
       ["2034-05-15","2034-05-15 00:00:00","2034-05-16 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2034-07-03","2034-07-03 00:00:00","2034-07-04 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2034-10-09","2034-10-09 00:00:00","2034-10-10 00:00:00","National Day of Wellness","public","2nd Monday in October",false,null],
+      ["2034-11-13","2034-11-13 00:00:00","2034-11-14 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2034-12-25","2034-12-25 00:00:00","2034-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2034-12-26","2034-12-26 00:00:00","2034-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ],
@@ -331,8 +393,11 @@
       ["2035-03-23","2035-03-23 00:00:00","2035-03-24 00:00:00","Good Friday","public","easter -2",false,null],
       ["2035-03-25","2035-03-25 00:00:00","2035-03-26 00:00:00","Easter Sunday","observance","easter",false,null],
       ["2035-03-26","2035-03-26 00:00:00","2035-03-27 00:00:00","Easter Monday","public","easter 1",false,null],
+      ["2035-05-07","2035-05-07 00:00:00","2035-05-08 00:00:00","Emancipation Day","public","1st Monday in May",false,null],
       ["2035-05-21","2035-05-21 00:00:00","2035-05-22 00:00:00","Discovery Day","public","3rd Monday in May",false,null],
       ["2035-07-02","2035-07-02 00:00:00","2035-07-03 00:00:00","Constitution Day","public","1st Monday in July",false,null],
+      ["2035-10-08","2035-10-08 00:00:00","2035-10-09 00:00:00","National Day of Wellness","public","2nd Monday in October",false,null],
+      ["2035-11-12","2035-11-12 00:00:00","2035-11-13 00:00:00","Remembrance Day","public","monday after 11-09",false,null],
       ["2035-12-25","2035-12-25 00:00:00","2035-12-26 00:00:00","Christmas Day","public","12-25",false,null],
       ["2035-12-26","2035-12-26 00:00:00","2035-12-27 00:00:00","Boxing Day","public","12-26",false,null]
     ]

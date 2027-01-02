@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-05",
+  "version": "2027-01-02",
   "license": "CC-BY-SA-4.0",
   "holidays": {
     "AD": {
@@ -246,7 +246,7 @@
         "easter 1": {
           "_name": "easter 1"
         },
-        "05-01": {
+        "1st monday in May": {
           "_name": "05-01"
         },
         "easter 49": {
@@ -256,14 +256,14 @@
         "easter 50": {
           "_name": "easter 50"
         },
-        "08-01": {
+        "1st monday in August": {
           "name": {
-            "en": "J’Ouvert Morning"
+            "en": "Carnival Monday"
           }
         },
-        "08-02": {
+        "tuesday after 1st monday in August since 2006": {
           "name": {
-            "en": "Last Lap"
+            "en": "Carnival Tuesday"
           }
         },
         "11-01 if saturday,sunday then next monday": {
@@ -475,30 +475,39 @@
           },
           "type": "observance"
         },
-        "10-19 and if saturday,sunday then next monday": {
+        "09-05 and if saturday,sunday then next monday since 2018": {
+          "name": {
+            "sq": "Dita e Shenjtërimit të Shenjt Terezës",
+            "en": "Mother Teresa Day"
+          },
+          "substitute": true
+        },
+        "10-19 and if saturday,sunday then next monday since 2004 and prior to 2018": {
           "name": {
             "sq": "Dita e Nënë Terezës",
             "en": "Mother Teresa Day"
           },
-          "substitute": true,
-          "active": [
-            {
-              "from": 2004
-            }
-          ]
+          "substitute": true
         },
-        "11-22": {
+        "11-22 prior to 2024": {
           "name": {
             "sq": "Dita e Alfabetit",
             "en": "Alphabet Day"
           },
           "type": "observance"
         },
-        "11-28 and if saturday,sunday then next monday": {
+        "11-22 and if saturday,sunday then next monday since 2024": {
+          "name": {
+            "sq": "Dita e Alfabetit",
+            "en": "Alphabet Day"
+          },
+          "substitute": true
+        },
+        "11-28 and if saturday then next monday if sunday then next tuesday": {
           "_name": "Independence Day",
           "substitute": true
         },
-        "11-29 and if saturday,sunday then next monday": {
+        "11-29 and if saturday then next monday if sunday then next tuesday": {
           "_name": "Liberation Day",
           "substitute": true
         },
@@ -550,7 +559,7 @@
         "01-01 P2D": {
           "_name": "01-01"
         },
-        "01-03 P3D": {
+        "01-03 P3D prior to 2022": {
           "name": {
             "en": "Pre-Christmas holidays",
             "hy": "Նախածննդյան տոներ"
@@ -558,6 +567,12 @@
         },
         "01-06": {
           "_name": "12-25"
+        },
+        "01-27 since 2026": {
+          "name": {
+            "en": "Day of Remembrance for Those Fallen in Defense of the Homeland",
+            "hy": "Հայրենիքի պաշտպանության համար զոհվածների հիշատակի օր"
+          }
         },
         "01-28": {
           "name": {
@@ -590,7 +605,10 @@
           "type": "observance"
         },
         "04-24": {
-          "_name": "Mothers Day"
+          "name": {
+            "en": "Armenian Genocide Remembrance Day",
+            "hy": "Հայոց ցեղասպանության զոհերի հիշատակի օր"
+          }
         },
         "05-01": {
           "_name": "05-01"
@@ -1124,6 +1142,12 @@
             "es": "Feriado Nacional de los Campeones Mundiales de Fútbol en la Copa Mundial de la FIFA CATAR 2022"
           }
         },
+        "2026-11-09": {
+          "name": {
+            "en": "Visit of Pope Leo XIV",
+            "es": "Visita del Papa León XIV"
+          }
+        },
         "2026-03-23": {
           "name": {
             "en": "Tourism Purposes Non-Working Day",
@@ -1579,6 +1603,7 @@
       ],
       "days": {
         "01-01 and if saturday,sunday then next monday": {
+          "substitute": true,
           "_name": "01-01"
         },
         "01-26 if saturday,sunday then next monday": {
@@ -2457,11 +2482,18 @@
         "easter 1": {
           "_name": "easter 1"
         },
-        "04-27": {
+        "04-27 if sunday then previous saturday since 2014": {
           "name": {
             "pap": "Aña di Rey",
             "nl": "Koningsdag",
             "en": "Kings Day"
+          }
+        },
+        "04-30 if sunday then previous saturday prior to 2014": {
+          "name": {
+            "pap": "Aña di La Reina",
+            "nl": "Koninginnedag",
+            "en": "Queen’s Day"
           }
         },
         "05-01 if sunday then next monday": {
@@ -2751,56 +2783,89 @@
           "substitute": true
         },
         "01-06": {
-          "_name": "01-06"
+          "_name": "01-06",
+          "type": "optional",
+          "note": "Catholic believers"
         },
         "easter": {
-          "_name": "easter"
+          "_name": "easter",
+          "type": "optional",
+          "note": "Catholic believers"
         },
         "easter 1": {
-          "_name": "easter 1"
+          "_name": "easter 1",
+          "type": "optional",
+          "note": "Catholic believers"
         },
         "easter 60": {
-          "_name": "easter 60"
+          "_name": "easter 60",
+          "type": "optional",
+          "note": "Catholic believers"
         },
         "08-15": {
-          "_name": "08-15"
+          "_name": "08-15",
+          "type": "optional",
+          "note": "Catholic believers"
         },
         "11-01": {
-          "_name": "11-01"
+          "_name": "11-01",
+          "type": "optional",
+          "note": "Catholic believers"
         },
         "11-02": {
-          "_name": "11-02"
+          "_name": "11-02",
+          "type": "optional",
+          "note": "Catholic believers"
         },
         "12-25": {
-          "_name": "12-25"
+          "_name": "12-25",
+          "type": "optional",
+          "note": "Catholic believers"
         },
         "12-26": {
-          "_name": "12-26"
+          "_name": "12-26",
+          "type": "optional",
+          "note": "Catholic believers"
         },
         "julian 01-01": {
-          "_name": "julian 01-01"
+          "_name": "julian 01-01",
+          "type": "optional",
+          "note": "Orthodox believers"
         },
         "orthodox": {
-          "_name": "orthodox"
+          "_name": "orthodox",
+          "type": "optional",
+          "note": "Orthodox believers"
         },
         "julian 08-15": {
           "_name": "08-15",
-          "note": "orthodox"
+          "type": "optional",
+          "note": "Orthodox believers"
         },
         "julian 12-25": {
-          "_name": "julian 12-25"
+          "_name": "julian 12-25",
+          "type": "optional",
+          "note": "Orthodox believers"
         },
         "1 Muharram": {
-          "_name": "1 Muharram"
+          "_name": "1 Muharram",
+          "type": "optional",
+          "note": "Muslim believers"
         },
         "12 Rabi al-awwal": {
-          "_name": "12 Rabi al-awwal"
+          "_name": "12 Rabi al-awwal",
+          "type": "optional",
+          "note": "Muslim believers"
         },
         "10 Dhu al-Hijjah P4D": {
-          "_name": "10 Dhu al-Hijjah"
+          "_name": "10 Dhu al-Hijjah",
+          "type": "optional",
+          "note": "Muslim believers"
         },
         "1 Shawwal P3D": {
-          "_name": "1 Shawwal"
+          "_name": "1 Shawwal",
+          "type": "optional",
+          "note": "Muslim believers"
         }
       },
       "states": {
@@ -2821,7 +2886,50 @@
             "W": {
               "name": "Western Herzegovina",
               "days": {
-                "11-25": false
+                "01-06": {
+                  "_name": "01-06",
+                  "type": "public"
+                },
+                "easter 1": {
+                  "_name": "easter 1",
+                  "type": "public"
+                },
+                "05-30": {
+                  "name": {
+                    "hr": "Dan svehrvatske državnosti",
+                    "en": "All-Croatian Statehood Day"
+                  }
+                },
+                "easter 60": {
+                  "_name": "easter 60",
+                  "type": "public"
+                },
+                "08-15": {
+                  "_name": "08-15",
+                  "type": "public"
+                },
+                "11-01": {
+                  "_name": "11-01",
+                  "type": "public"
+                },
+                "11-02": {
+                  "_name": "11-02",
+                  "type": "public"
+                },
+                "11-18": {
+                  "name": {
+                    "hr": "Dan utemeljenja Hrvatske zajednice Herceg-Bosne i Dan Županije Zapadnohercegovačke",
+                    "en": "Herceg-Bosna Foundation Day and Day of the Western Herzegovina Canton"
+                  }
+                },
+                "12-25": {
+                  "_name": "12-25",
+                  "type": "public"
+                },
+                "12-26": {
+                  "_name": "12-26",
+                  "type": "public"
+                }
               }
             }
           }
@@ -2959,9 +3067,14 @@
         },
         "bengali-revised 12-3": {
           "name": {
-            "bn": "মুজিব জয়ন",
+            "bn": "মুজিব জয়ন্তী",
             "en": "Mujib’s Birthday & Children’s Day"
-          }
+          },
+          "active": [
+            {
+              "to": "2024-10-16"
+            }
+          ]
         },
         "bengali-revised 12-12": {
           "name": {
@@ -2986,7 +3099,34 @@
           "name": {
             "bn": "জাতীয় শোক দিবস",
             "en": "National Mourning Day"
-          }
+          },
+          "active": [
+            {
+              "to": "2024-08-13"
+            }
+          ]
+        },
+        "08-05": {
+          "name": {
+            "bn": "জুলাই গণঅভ্যুত্থান দিবস",
+            "en": "July Mass Uprising Day"
+          },
+          "active": [
+            {
+              "from": "2025-07-02"
+            }
+          ]
+        },
+        "11-07": {
+          "name": {
+            "bn": "জাতীয় বিপ্লব ও সংহতি দিবস",
+            "en": "National Revolution and Solidarity Day"
+          },
+          "active": [
+            {
+              "from": "2026-04-16"
+            }
+          ]
         },
         "12-16": {
           "name": {
@@ -2995,16 +3135,194 @@
           }
         },
         "10 Muharram": {
-          "_name": "10 Muharram"
+          "_name": "10 Muharram",
+          "disable": [
+            "2021-08-18",
+            "2022-08-08",
+            "2023-07-28",
+            "2024-07-16",
+            "2025-07-05",
+            "2026-06-25",
+            "2027-06-15"
+          ],
+          "enable": [
+            "2021-08-20",
+            "2022-08-09",
+            "2023-07-29",
+            "2024-07-17",
+            "2025-07-06",
+            "2026-06-26",
+            "2027-06-16"
+          ]
         },
         "12 Rabi al-awwal": {
-          "_name": "12 Rabi al-awwal"
+          "_name": "12 Rabi al-awwal",
+          "disable": [
+            "2021-10-18",
+            "2022-10-08",
+            "2023-09-27",
+            "2024-09-15",
+            "2025-09-04",
+            "2026-08-25",
+            "2027-08-14"
+          ],
+          "enable": [
+            "2021-10-20",
+            "2022-10-09",
+            "2023-09-28",
+            "2024-09-16",
+            "2025-09-06",
+            "2026-08-26",
+            "2027-08-15"
+          ]
+        },
+        "2021-05-07": {
+          "name": {
+            "bn": "জুমাতুল বিদা",
+            "en": "Jumatul Bida"
+          }
+        },
+        "2022-04-29": {
+          "name": {
+            "bn": "জুমাতুল বিদা",
+            "en": "Jumatul Bida"
+          }
+        },
+        "2023-04-21": {
+          "name": {
+            "bn": "জুমাতুল বিদা",
+            "en": "Jumatul Bida"
+          }
+        },
+        "2024-04-05": {
+          "name": {
+            "bn": "জুমাতুল বিদা",
+            "en": "Jumatul Bida"
+          }
+        },
+        "2025-03-28": {
+          "name": {
+            "bn": "জুমাতুল বিদা",
+            "en": "Jumatul Bida"
+          }
+        },
+        "2026-03-20": {
+          "name": {
+            "bn": "জুমাতুল বিদা",
+            "en": "Jumatul Bida"
+          }
+        },
+        "2027-03-05": {
+          "name": {
+            "bn": "জুমাতুল বিদা",
+            "en": "Jumatul Bida"
+          }
         },
         "1 Shawwal P3D": {
           "_name": "1 Shawwal"
         },
+        "2023-04-20": {
+          "_name": "1 Shawwal"
+        },
+        "2025-03-29": {
+          "_name": "1 Shawwal"
+        },
+        "2025-04-02 P2D": {
+          "_name": "1 Shawwal"
+        },
+        "2026-03-18 P2D": {
+          "_name": "1 Shawwal"
+        },
+        "2026-03-23": {
+          "_name": "1 Shawwal"
+        },
+        "2027-03-08": {
+          "_name": "1 Shawwal"
+        },
+        "2027-03-12": {
+          "_name": "1 Shawwal"
+        },
         "10 Dhu al-Hijjah P3D": {
           "_name": "10 Dhu al-Hijjah"
+        },
+        "2023-06-27": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2025-06-05": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2025-06-09 P4D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2026-05-25 P2D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2026-05-30 P2D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2027-05-15": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2027-05-19 P2D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "15 Shaban": {
+          "_name": "15 Shaban",
+          "name": {
+            "bn": "শবে বরাত"
+          },
+          "active": [
+            {
+              "from": "2021-01-01"
+            }
+          ],
+          "disable": [
+            "2021-03-28",
+            "2022-03-18",
+            "2023-03-07",
+            "2024-02-25",
+            "2025-02-14",
+            "2026-02-03",
+            "2027-01-23"
+          ],
+          "enable": [
+            "2021-03-30",
+            "2022-03-19",
+            "2023-03-08",
+            "2024-02-26",
+            "2025-02-15",
+            "2026-02-04",
+            "2027-01-24"
+          ]
+        },
+        "27 Ramadan": {
+          "_name": "27 Ramadan",
+          "name": {
+            "bn": "শবে কদর"
+          },
+          "active": [
+            {
+              "from": "2021-01-01"
+            }
+          ],
+          "disable": [
+            "2021-05-09",
+            "2022-04-28",
+            "2023-04-18",
+            "2024-04-06",
+            "2025-03-27",
+            "2026-03-16",
+            "2027-03-06"
+          ],
+          "enable": [
+            "2021-05-10",
+            "2022-04-29",
+            "2023-04-19",
+            "2024-04-07",
+            "2025-03-28",
+            "2026-03-17",
+            "2027-03-07"
+          ]
         },
         "05-19": {
           "name": {
@@ -3016,14 +3334,28 @@
             "2017-05-10",
             "2018-04-29",
             "2019-05-19",
-            "2020-05-07"
+            "2020-05-07",
+            "2021-05-26",
+            "2022-05-15",
+            "2023-05-04",
+            "2024-05-22",
+            "2025-05-11",
+            "2026-05-01",
+            "2027-05-20"
           ],
           "disable": [
             "2016-05-19",
             "2017-05-19",
             "2018-05-19",
             "2019-05-19",
-            "2020-05-19"
+            "2020-05-19",
+            "2021-05-19",
+            "2022-05-19",
+            "2023-05-19",
+            "2024-05-19",
+            "2025-05-19",
+            "2026-05-19",
+            "2027-05-19"
           ]
         },
         "08-24": {
@@ -3036,14 +3368,28 @@
             "2017-08-14",
             "2018-09-02",
             "2019-08-24",
-            "2020-08-11"
+            "2020-08-11",
+            "2021-08-30",
+            "2022-08-18",
+            "2023-09-06",
+            "2024-08-26",
+            "2025-08-16",
+            "2026-09-04",
+            "2027-08-25"
           ],
           "disable": [
             "2016-08-24",
             "2017-08-24",
             "2018-08-24",
             "2019-08-24",
-            "2020-08-24"
+            "2020-08-24",
+            "2021-08-24",
+            "2022-08-24",
+            "2023-08-24",
+            "2024-08-24",
+            "2025-08-24",
+            "2026-08-24",
+            "2027-08-24"
           ]
         },
         "10-08": {
@@ -3056,15 +3402,59 @@
             "2017-09-30",
             "2018-10-19",
             "2019-10-08",
-            "2020-10-25"
+            "2020-10-25",
+            "2021-10-15",
+            "2022-10-05",
+            "2023-10-24",
+            "2024-10-13",
+            "2025-10-02",
+            "2026-10-21",
+            "2027-10-10"
           ],
           "disable": [
             "2016-10-08",
             "2017-10-08",
             "2018-10-08",
             "2019-10-08",
-            "2020-10-08"
+            "2020-10-08",
+            "2021-10-08",
+            "2022-10-08",
+            "2023-10-08",
+            "2024-10-08",
+            "2025-10-08",
+            "2026-10-08",
+            "2027-10-08"
           ]
+        },
+        "2025-10-01": {
+          "name": {
+            "bn": "দুর্গা পূজা (নবমী)",
+            "en": "Durga Puja (Nabami)"
+          }
+        },
+        "2026-10-20": {
+          "name": {
+            "bn": "দুর্গা পূজা (নবমী)",
+            "en": "Durga Puja (Nabami)"
+          }
+        },
+        "2027-10-09": {
+          "name": {
+            "bn": "দুর্গা পূজা (নবমী)",
+            "en": "Durga Puja (Nabami)"
+          }
+        },
+        "2024-10-10": {
+          "name": {
+            "bn": "দুর্গা পূজা",
+            "en": "Durga Puja"
+          }
+        },
+        "2026-10-22": {
+          "name": {
+            "bn": "দুর্গা পূজা",
+            "en": "Durga Puja"
+          }
         },
         "12-25": {
           "_name": "12-25"
@@ -3788,10 +4178,55 @@
         "easter -2": {
           "_name": "easter -2"
         },
+        "05-24": {
+          "name": {
+            "en": "Bermuda Day"
+          },
+          "active": [
+            {
+              "to": 2018
+            }
+          ]
+        },
+        "substitutes 05-24 if saturday, sunday then next monday": {
+          "name": {
+            "en": "Bermuda Day"
+          },
+          "substitute": true,
+          "type": "bank",
+          "note": "Goverment offices close",
+          "active": [
+            {
+              "to": 2018
+            }
+          ]
+        },
         "friday before 06-01": {
           "name": {
             "en": "Bermuda Day"
-          }
+          },
+          "active": [
+            {
+              "from": 2018,
+              "to": 2021
+            }
+          ],
+          "disable": [
+            "2019-05-31"
+          ],
+          "enable": [
+            "2019-05-24"
+          ]
+        },
+        "friday before 05-29": {
+          "name": {
+            "en": "Bermuda Day"
+          },
+          "active": [
+            {
+              "from": 2021
+            }
+          ]
         },
         "3nd monday in June": {
           "name": {
@@ -3806,7 +4241,22 @@
         "friday before 08-05": {
           "name": {
             "en": "Somers’ Day"
-          }
+          },
+          "active": [
+            {
+              "to": 2020
+            }
+          ]
+        },
+        "friday before 08-05 #1": {
+          "name": {
+            "en": "Mary Prince Day"
+          },
+          "active": [
+            {
+              "from": 2020
+            }
+          ]
         },
         "monday after 09-01": {
           "name": {
@@ -3872,7 +4322,7 @@
             "ms": "Hari Kebangsaan"
           }
         },
-        "03-31": {
+        "05-31": {
           "name": {
             "en": "Armed Forces Day",
             "ms": "Hari Angkatan Bersenjata Diraja Brunei"
@@ -4282,11 +4732,18 @@
         "easter 1": {
           "_name": "easter 1"
         },
-        "04-27": {
+        "04-27 if sunday then previous saturday since 2014": {
           "name": {
             "pap": "Aña di Rey",
             "nl": "Koningsdag",
             "en": "Kings Day"
+          }
+        },
+        "04-30 if sunday then previous saturday prior to 2014": {
+          "name": {
+            "pap": "Dia di la Reina",
+            "nl": "Koninginnedag",
+            "en": "Queen’s Day"
           }
         },
         "05-01 if sunday then next monday": {
@@ -4785,6 +5242,10 @@
                       "from": "1956-08-30"
                     }
                   ]
+                },
+                "easter 60": {
+                  "_name": "easter 60",
+                  "type": "public"
                 }
               }
             }
@@ -4824,6 +5285,10 @@
             "BH": {
               "name": "Belo Horizonte",
               "days": {
+                "easter 60": {
+                  "_name": "easter 60",
+                  "type": "public"
+                },
                 "08-15": {
                   "_name": "08-15",
                   "name": {
@@ -4930,7 +5395,18 @@
               },
               "active": [
                 {
-                  "from": "2009-07-02"
+                  "from": "2009-07-02",
+                  "to": "2017-06-08"
+                }
+              ]
+            },
+            "03-06": {
+              "name": {
+                "pt": "Revolução Pernambucana de 1817"
+              },
+              "active": [
+                {
+                  "from": "2017-06-08"
                 }
               ]
             }
@@ -5002,6 +5478,10 @@
             "CU": {
               "name": "Curitiba",
               "days": {
+                "easter 60": {
+                  "_name": "easter 60",
+                  "type": "public"
+                },
                 "09-08": {
                   "name": {
                     "pt": "Nossa Senhora da Luz dos Pinhais"
@@ -5475,7 +5955,17 @@
             "en": "Botswana Day"
           }
         },
-        "substitutes 09-30 if saturday,sunday then next monday": {
+        "substitutes 09-30 if saturday then next monday": {
+          "name": {
+            "en": "Public Holiday"
+          }
+        },
+        "10-01": {
+          "name": {
+            "en": "Botswana Day Holiday"
+          }
+        },
+        "substitutes 10-01 if sunday then next monday if monday then next tuesday": {
           "name": {
             "en": "Public Holiday"
           }
@@ -5513,6 +6003,14 @@
       "days": {
         "01-01": {
           "_name": "01-01"
+        },
+        "01-02": {
+          "_name": "01-01",
+          "active": [
+            {
+              "from": 2020
+            }
+          ]
         },
         "julian 12-25": {
           "_name": "12-25",
@@ -5846,6 +6344,12 @@
                   "from": 2019
                 }
               ]
+            },
+            "09-30 since 2023": {
+              "name": {
+                "en": "National Day for Truth and Reconciliation",
+                "fr": "Journée nationale de la vérité et de la réconciliation"
+              }
             }
           }
         },
@@ -5886,6 +6390,12 @@
                 "fr": "Jour du Souvenir"
               },
               "type": "optional"
+            },
+            "09-30 since 2024": {
+              "name": {
+                "en": "National Day for Truth and Reconciliation",
+                "fr": "Journée nationale de la vérité et de la réconciliation"
+              }
             }
           }
         },
@@ -5983,10 +6493,28 @@
                 "fr": "Fête du Patrimoine"
               }
             },
+            "monday before 05-25": {
+              "name": {
+                "en": "Victoria Day",
+                "fr": "Fête de la Reine"
+              },
+              "type": "optional"
+            },
+            "easter 1": {
+              "_name": "easter 1",
+              "type": "optional"
+            },
             "1st monday in August": {
               "name": {
                 "en": "Natal Day",
                 "fr": "Jour de la Fondation"
+              },
+              "type": "optional"
+            },
+            "2nd monday after 10-01": {
+              "name": {
+                "en": "Thanksgiving",
+                "fr": "Action de grâce"
               },
               "type": "optional"
             },
@@ -5995,6 +6523,10 @@
                 "en": "Remembrance Day",
                 "fr": "Jour du Souvenir"
               }
+            },
+            "12-26": {
+              "_name": "12-26",
+              "type": "optional"
             }
           }
         },
@@ -6041,6 +6573,12 @@
             },
             "12-26": {
               "_name": "12-26"
+            },
+            "09-30 since 2022": {
+              "name": {
+                "en": "National Day for Truth and Reconciliation",
+                "fr": "Journée nationale de la vérité et de la réconciliation"
+              }
             }
           }
         },
@@ -6085,7 +6623,13 @@
                 "fr": "Jour du Souvenir"
               }
             },
-            "09-30 since 2021": false
+            "09-30 since 2021": false,
+            "09-30 since 2022": {
+              "name": {
+                "en": "National Day for Truth and Reconciliation",
+                "fr": "Journée nationale de la vérité et de la réconciliation"
+              }
+            }
           }
         },
         "ON": {
@@ -6165,7 +6709,13 @@
                 "fr": "Jour du Souvenir"
               }
             },
-            "09-30 since 2021": false
+            "09-30 since 2021": false,
+            "09-30 since 2022": {
+              "name": {
+                "en": "National Day for Truth and Reconciliation",
+                "fr": "Journée nationale de la vérité et de la réconciliation"
+              }
+            }
           }
         },
         "QC": {
@@ -6286,6 +6836,12 @@
               "name": {
                 "en": "National Indigenous Peoples Day",
                 "fr": "Journée nationale des Autochthones"
+              }
+            },
+            "09-30 since 2023": {
+              "name": {
+                "en": "National Day for Truth and Reconciliation",
+                "fr": "Journée nationale de la vérité et de la réconciliation"
               }
             }
           }
@@ -7405,14 +7961,7 @@
             "08-15": {
               "_name": "08-15"
             },
-            "monday after 3rd sunday after 09-01": {
-              "name": {
-                "de": "Bettagsmontag",
-                "fr": "Lundi du Jeûne Fédéral",
-                "en": "Monday after Federal Day of Thanksgiving, Repentance and Prayer"
-              },
-              "type": "bank"
-            },
+            "3rd sunday after 09-01": false,
             "11-01": {
               "_name": "11-01"
             },
@@ -7858,6 +8407,9 @@
         },
         "easter -2": {
           "_name": "easter -2"
+        },
+        "easter -1": {
+          "_name": "easter -1"
         },
         "easter": {
           "_name": "easter"
@@ -9075,14 +9627,40 @@
           "type": "observance"
         },
         "04-11": {
+          "disable": [
+            "2023-04-11",
+            "2024-04-11"
+          ],
+          "enable": [
+            "2023-04-10",
+            "2024-04-15"
+          ],
           "name": {
             "es": "Gesta Heroica de Juan Santamaría"
           }
         },
         "05-01": {
+          "disable": [
+            "2021-05-01"
+          ],
+          "enable": [
+            "2021-05-03"
+          ],
           "_name": "05-01"
         },
         "07-25": {
+          "disable": [
+            "2020-07-25",
+            "2021-07-25",
+            "2023-07-25",
+            "2024-07-25"
+          ],
+          "enable": [
+            "2020-07-27",
+            "2021-07-26",
+            "2023-07-24",
+            "2024-07-29"
+          ],
           "name": {
             "en": "Guanacaste Day",
             "es": "Anexión del Partido de Nicoya"
@@ -9095,15 +9673,65 @@
           }
         },
         "08-15": {
+          "disable": [
+            "2020-08-15",
+            "2023-08-15",
+            "2024-08-15"
+          ],
+          "enable": [
+            "2020-08-17",
+            "2023-08-14",
+            "2024-08-19"
+          ],
           "_name": "Mothers Day"
         },
+        "08-31 since 2022": {
+          "disable": [
+            "2022-08-31",
+            "2023-08-31"
+          ],
+          "enable": [
+            "2022-09-04",
+            "2023-09-03"
+          ],
+          "name": {
+            "en": "Day of the Black Person and Afro-Costa Rican Culture",
+            "es": "Día de la Persona Negra y la Cultura Afrocostarricense"
+          }
+        },
         "09-15": {
+          "disable": [
+            "2020-09-15",
+            "2021-09-15",
+            "2022-09-15"
+          ],
+          "enable": [
+            "2020-09-14",
+            "2021-09-13",
+            "2022-09-19"
+          ],
           "_name": "Independence Day"
         },
-        "10-12 if monday then previous friday": {
+        "10-12 if tuesday,wednesday,thursday,friday then next monday prior to 2020": {
           "name": {
             "en": "Columbus Day",
             "es": "Día de la Raza"
+          }
+        },
+        "12-01 since 2020": {
+          "disable": [
+            "2020-12-01",
+            "2021-12-01",
+            "2022-12-01"
+          ],
+          "enable": [
+            "2020-11-30",
+            "2021-11-29",
+            "2022-12-05"
+          ],
+          "name": {
+            "en": "Army Abolition Day",
+            "es": "Día de la Abolición del Ejército"
           }
         },
         "12-25": {
@@ -9293,11 +9921,18 @@
         "easter 1": {
           "_name": "easter 1"
         },
-        "04-27": {
+        "04-27 if sunday then previous saturday since 2014": {
           "name": {
             "pap": "Aña di Rey",
             "nl": "Koningsdag",
             "en": "Kings Day"
+          }
+        },
+        "04-30 if sunday then previous saturday prior to 2014": {
+          "name": {
+            "pap": "Dia di la Reina",
+            "nl": "Koninginnedag",
+            "en": "Queen’s Day"
           }
         },
         "05-01 if sunday then next monday": {
@@ -9607,6 +10242,10 @@
           "_name": "02-14",
           "type": "observance"
         },
+        "03-08": {
+          "_name": "03-08",
+          "type": "observance"
+        },
         "easter -52": {
           "name": {
             "de": "Weiberfastnacht",
@@ -9761,13 +10400,8 @@
         "BE": {
           "name": "Berlin",
           "days": {
-            "03-08": {
-              "_name": "03-08",
-              "active": [
-                {
-                  "from": "2019-01-01"
-                }
-              ]
+            "03-08 since 2019": {
+              "_name": "03-08"
             },
             "easter": {
               "_name": "easter",
@@ -10183,6 +10817,13 @@
         "easter 39": {
           "_name": "easter 39"
         },
+        "easter 40": {
+          "name": {
+            "da": "Banklukkedag",
+            "en": "Bank closing day"
+          },
+          "type": "bank"
+        },
         "05-01": {
           "_name": "05-01",
           "type": "observance",
@@ -10194,7 +10835,7 @@
         },
         "06-05": {
           "_name": "Constitution Day",
-          "type": "observance",
+          "type": "bank",
           "note": "Not a public holiday; shops closed by law"
         },
         "easter 49": {
@@ -10205,7 +10846,7 @@
         },
         "12-24": {
           "_name": "12-24",
-          "type": "observance",
+          "type": "bank",
           "note": "Not a public holiday; shops closed by law"
         },
         "12-25": {
@@ -10213,6 +10854,10 @@
         },
         "12-26": {
           "_name": "12-26"
+        },
+        "12-31": {
+          "_name": "12-31",
+          "type": "bank"
         }
       }
     },
@@ -11522,10 +12167,6 @@
                 }
               ]
             },
-            "substitutes 05-01 if Saturday, Sunday then next Monday": {
-              "substitute": true,
-              "_name": "05-01"
-            },
             "12-26": {
               "name": {
                 "ca": "Sant Esteve",
@@ -12313,7 +12954,83 @@
         },
         "sunday before 06-01": {
           "_name": "Mothers Day",
-          "type": "observance"
+          "type": "observance",
+          "disable": [
+            "1950-05-28",
+            "1955-05-29",
+            "1958-05-25",
+            "1966-05-29",
+            "1969-05-25",
+            "1971-05-30",
+            "1977-05-29",
+            "1980-05-25",
+            "1982-05-30",
+            "1985-05-26",
+            "1993-05-30",
+            "1996-05-26",
+            "1998-05-31",
+            "2004-05-30",
+            "2007-05-27",
+            "2009-05-31",
+            "2012-05-27",
+            "2020-05-31",
+            "2023-05-28",
+            "2034-05-28",
+            "2039-05-29",
+            "2042-05-25",
+            "2045-05-28",
+            "2050-05-29",
+            "2053-05-25",
+            "2061-05-29",
+            "2064-05-25",
+            "2066-05-30",
+            "2072-05-29",
+            "2075-05-26",
+            "2077-05-30",
+            "2080-05-26",
+            "2088-05-30",
+            "2091-05-27",
+            "2093-05-31",
+            "2099-05-31"
+          ],
+          "enable": [
+            "1950-06-04",
+            "1955-06-05",
+            "1958-06-01",
+            "1966-06-05",
+            "1969-06-01",
+            "1971-06-06",
+            "1977-06-05",
+            "1980-06-01",
+            "1982-06-06",
+            "1985-06-02",
+            "1993-06-06",
+            "1996-06-02",
+            "1998-06-07",
+            "2004-06-06",
+            "2007-06-03",
+            "2009-06-07",
+            "2012-06-03",
+            "2020-06-07",
+            "2023-06-04",
+            "2034-06-04",
+            "2039-06-05",
+            "2042-06-01",
+            "2045-06-04",
+            "2050-06-05",
+            "2053-06-01",
+            "2061-06-05",
+            "2064-06-01",
+            "2066-06-06",
+            "2072-06-05",
+            "2075-06-02",
+            "2077-06-06",
+            "2080-06-02",
+            "2088-06-06",
+            "2091-06-03",
+            "2093-06-07",
+            "2099-06-07"
+          ]
         },
         "07-14": {
           "name": {
@@ -12523,9 +13240,13 @@
             "en": "Spring bank holiday"
           },
           "disable": [
+            "2002-05-27",
+            "2012-05-28",
             "2022-05-30"
           ],
           "enable": [
+            "2002-06-04",
+            "2012-06-04",
             "2022-06-02"
           ]
         },
@@ -12542,6 +13263,16 @@
         "substitutes 12-26 if saturday then next monday if sunday then next tuesday": {
           "substitute": true,
           "_name": "12-26"
+        },
+        "2002-06-03": {
+          "name": {
+            "en": "Queen’s Golden Jubilee"
+          }
+        },
+        "2011-04-29": {
+          "name": {
+            "en": "Royal Wedding"
+          }
         },
         "2012-06-05": {
           "name": {
@@ -12876,6 +13607,17 @@
             "en": "Saint Andrew the First-Called Day"
           }
         },
+        "05-17": {
+          "name": {
+            "ge": "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე",
+            "en": "Day of Family Sanctity and Respect for Parents"
+          },
+          "active": [
+            {
+              "from": "2024-12-02"
+            }
+          ]
+        },
         "05-26": {
           "name": {
             "ge": "დამოუკიდებლობის დღე",
@@ -12939,6 +13681,11 @@
         "05-09": {
           "name": {
             "en": "Liberation Day"
+          }
+        },
+        "1st monday before 09-01": {
+          "name": {
+            "en": "Summer bank holiday"
           }
         }
       }
@@ -14332,19 +15079,25 @@
           },
           "type": "observance"
         },
-        "10-03": {
+        "1st wednesday in October 12:00 P3D since 2015": {
+          "name": {
+            "en": "Morazán Week",
+            "es": "Semana Morazánica"
+          }
+        },
+        "10-03 prior to 2015": {
           "name": {
             "en": "Soldier’s Day",
             "es": "Día del Soldado"
           }
         },
-        "10-12": {
+        "10-12 prior to 2015": {
           "name": {
             "es": "Día de la Raza",
             "en": "Columbus Day"
           }
         },
-        "10-21": {
+        "10-21 prior to 2015": {
           "name": {
             "es": "Día de las Fuerzas Armadas",
             "en": "Armed forces Day"
@@ -15452,6 +16205,11 @@
         "easter 1": {
           "_name": "easter 1"
         },
+        "2022-03-18": {
+          "name": {
+            "en": "Day of Remembrance and Recognition"
+          }
+        },
         "1st monday in May": {
           "name": {
             "en": "First Monday in May"
@@ -15779,11 +16537,40 @@
         "2nd friday in June": {
           "name": {
             "en": "Tourist Trophy, Senior Race Day"
-          }
+          },
+          "active": [
+            {
+              "to": 2019
+            }
+          ]
         },
-        "07-05": {
+        "friday after 06-05": {
+          "name": {
+            "en": "Tourist Trophy, Senior Race Day"
+          },
+          "active": [
+            {
+              "from": 2019
+            }
+          ],
+          "disable": [
+            "2020-06-05",
+            "2021-06-11"
+          ],
+          "enable": [
+            "2020-08-28",
+            "2021-08-27"
+          ]
+        },
+        "07-05 and if saturday, sunday then next monday": {
+          "substitute": true,
           "name": {
             "en": "Tynwald Day"
+          }
+        },
+        "1st monday before 09-01": {
+          "name": {
+            "en": "Summer bank holiday"
           }
         }
       }
@@ -16115,13 +16902,20 @@
         "JK": {
           "name": "Jammu and Kashmir",
           "days": {
-            "07-13": {
+            "07-13 prior to 2020": {
               "name": {
-                "en": "Bhanu Jayanti / Martyrs’ Day",
-                "hi": "भानु जयंती / शहीद दिवस",
-                "ta": "பானு ஜெயந்தி / தியாகிகள் தினம்"
+                "en": "Martyrs’ Day",
+                "hi": "शहीद दिवस",
+                "ta": "தியாகிகள் தினம்"
               },
-              "note": "Birth anniversary of Bhanubhakta Acharya in Sikkim; Commemorates people killed in 1931 protests in Jammu and Kashmir"
+              "note": "Commemorates people killed in 1931 protests in Jammu and Kashmir"
+            },
+            "10-26 since 2020": {
+              "name": {
+                "en": "Accession Day",
+                "hi": "विलय दिवस",
+                "ta": "இணைப்பு தினம்"
+              }
             }
           }
         },
@@ -16677,7 +17471,7 @@
         "easter 1": {
           "_name": "easter 1"
         },
-        "thursday after 04-18": {
+        "thursday after 04-19": {
           "name": {
             "is": "Sumardagurinn fyrsti",
             "en": "First Day of Summer"
@@ -18336,6 +19130,24 @@
             "en": "Korean New Year",
             "ko": "설날"
           }
+        },
+        "2025-01-27": {
+          "name": {
+            "en": "Temporary Holiday",
+            "ko": "임시 공휴일"
+          }
+        },
+        "2025-06-03": {
+          "name": {
+            "en": "Presidential Election Day",
+            "ko": "대통령 선거"
+          }
+        },
+        "2026-06-03": {
+          "name": {
+            "en": "Local Election Day",
+            "ko": "전국동시지방선거"
+          }
         }
       }
     },
@@ -18373,6 +19185,16 @@
         "easter 1": {
           "_name": "easter 1"
         },
+        "1st Monday in May": {
+          "name": {
+            "en": "Emancipation Day"
+          },
+          "active": [
+            {
+              "from": 2024
+            }
+          ]
+        },
         "3rd Monday in May": {
           "name": {
             "en": "Discovery Day"
@@ -18383,17 +19205,53 @@
             "en": "Constitution Day"
           }
         },
+        "2nd Monday in October": {
+          "name": {
+            "en": "National Day of Wellness"
+          },
+          "active": [
+            {
+              "from": 2027
+            }
+          ]
+        },
+        "monday after 11-09": {
+          "name": {
+            "en": "Remembrance Day"
+          }
+        },
         "12-25": {
           "_name": "12-25"
         },
+        "substitutes 12-25 if saturday then next monday if sunday then next tuesday": {
+          "_name": "12-25",
+          "substitute": true
+        },
         "12-26": {
           "_name": "12-26"
+        },
+        "substitutes 12-26 if saturday then next monday if sunday then next tuesday": {
+          "_name": "12-26",
+          "substitute": true
         },
         "2017-05-24": {
           "name": "General Election Day"
         },
         "2021-04-14": {
           "name": "General Election Day"
+        },
+        "2025-04-30": {
+          "name": "General Election Day"
+        },
+        "2023-05-08": {
+          "name": {
+            "en": "King Charles III’s Coronation"
+          }
+        },
+        "2015-06-15": {
+          "name": {
+            "en": "Queen’s Birthday"
+          }
         },
         "2016-06-13": {
           "name": {
@@ -18432,22 +19290,22 @@
         },
         "2023-06-19": {
           "name": {
-            "en": "Queen’s Birthday"
+            "en": "King’s Birthday"
           }
         },
         "2024-06-17": {
           "name": {
-            "en": "Queen’s Birthday"
+            "en": "King’s Birthday"
           }
         },
-        "2025-06-16": {
+        "2025-06-23": {
           "name": {
-            "en": "Queen’s Birthday"
+            "en": "King’s Birthday"
           }
         },
         "2026-06-15": {
           "name": {
-            "en": "Queen’s Birthday"
+            "en": "King’s Birthday"
           }
         }
       }
@@ -22356,9 +23214,9 @@
         },
         "05-27": {
           "name": {
-            "en": "Children’s Day",
-            "type": "school"
-          }
+            "en": "Children’s Day"
+          },
+          "type": "school"
         },
         "05-29 prior to 2018": {
           "name": {
@@ -23876,6 +24734,38 @@
         "01-01": {
           "_name": "01-01"
         },
+        "2015-01-02": {
+          "name": {
+            "en": "Additional special non-working day",
+            "fil": "Karagdagang special non-working day"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
+        "2016-01-02": {
+          "name": {
+            "en": "Additional special non-working day",
+            "fil": "Karagdagang special non-working day"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
+        "2017-01-02": {
+          "name": {
+            "en": "Additional special non-working day",
+            "fil": "Karagdagang special non-working day"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
+        "2023-01-02": {
+          "name": {
+            "en": "Additional special non-working day",
+            "fil": "Karagdagang special non-working day"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
         "01-23": {
           "type": "observance",
           "name": {
@@ -23888,7 +24778,18 @@
           "name": {
             "en": "Chinese New Year",
             "fil": "Bagong Taon ng mga Tsino"
-          }
+          },
+          "disable": [
+            "2023-01-22"
+          ]
+        },
+        "2024-02-09": {
+          "name": {
+            "en": "Additional special non-working day",
+            "fil": "Karagdagang special non-working day"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
         },
         "02-02": {
           "type": "observance",
@@ -23907,7 +24808,21 @@
             "fil": "Anibersaryo ng Rebolusyon sa EDSA"
           },
           "type": "optional",
-          "note": "Non-working Day"
+          "note": "Non-working Day",
+          "disable": [
+            "2015-02-25",
+            "2023-02-25"
+          ],
+          "enable": [
+            "2023-02-24"
+          ]
+        },
+        "2015-02-25": {
+          "name": {
+            "en": "EDSA Revolution Anniversary",
+            "fil": "Anibersaryo ng Rebolusyon sa EDSA"
+          },
+          "type": "school"
         },
         "02-25 since 2024": {
           "name": {
@@ -23929,13 +24844,20 @@
           "note": "Non-working Day"
         },
         "easter": {
-          "_name": "easter"
+          "_name": "easter",
+          "type": "observance"
         },
         "04-09": {
           "name": {
             "en": "Day of Valor",
             "fil": "Araw ng Kagitingan"
-          }
+          },
+          "disable": [
+            "2023-04-09"
+          ],
+          "enable": [
+            "2023-04-10"
+          ]
         },
         "04-27": {
           "type": "observance",
@@ -23950,6 +24872,46 @@
             "en": "Labour Day",
             "fil": "Araw ng mga Manggagawa"
           }
+        },
+        "2016-05-09": {
+          "name": {
+            "en": "Election Day",
+            "fil": "Araw ng Halalan"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
+        "2018-05-14": {
+          "name": {
+            "en": "Election Day",
+            "fil": "Araw ng Halalan"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
+        "2019-05-13": {
+          "name": {
+            "en": "Election Day",
+            "fil": "Araw ng Halalan"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
+        "2022-05-09": {
+          "name": {
+            "en": "Election Day",
+            "fil": "Araw ng Halalan"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
+        "2025-05-12": {
+          "name": {
+            "en": "Election Day",
+            "fil": "Araw ng Halalan"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
         },
         "06-12": {
           "_name": "Independence Day"
@@ -23969,18 +24931,31 @@
             "2011-06-19"
           ]
         },
-        "2011-06-19": {
+        "2011-06-20": {
           "name": {
             "en": "José Rizal’s birthday",
             "fil": "Araw ng Kapanganakan ni José Rizal"
-          }
+          },
+          "type": "optional",
+          "note": "Non-working Day"
         },
         "07-27": {
           "type": "observance",
           "name": {
             "en": "Iglesia ni Cristo Day",
             "fil": "Araw ng Iglesia ni Cristo"
-          }
+          },
+          "disable": [
+            "2025-07-27"
+          ]
+        },
+        "2025-07-27": {
+          "name": {
+            "en": "Iglesia ni Cristo Day",
+            "fil": "Araw ng Iglesia ni Cristo"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
         },
         "08-21": {
           "name": {
@@ -23988,7 +24963,13 @@
             "fil": "Araw ng Kabayanihan ni Ninoy Aquino"
           },
           "type": "optional",
-          "note": "Non-working Day"
+          "note": "Non-working Day",
+          "disable": [
+            "2024-08-21"
+          ],
+          "enable": [
+            "2024-08-23"
+          ]
         },
         "1st monday before September": {
           "name": {
@@ -24003,6 +24984,46 @@
             "fil": "Piyestang Zhōngqiū Jié"
           }
         },
+        "2016-10-31": {
+          "name": {
+            "en": "Additional special non-working day",
+            "fil": "Karagdagang special non-working day"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
+        "2017-10-31": {
+          "name": {
+            "en": "Additional special non-working day",
+            "fil": "Karagdagang special non-working day"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
+        "2022-10-31": {
+          "name": {
+            "en": "Additional special non-working day",
+            "fil": "Karagdagang special non-working day"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
+        "2023-10-30": {
+          "name": {
+            "en": "Election Day",
+            "fil": "Araw ng Halalan"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
+        "2025-10-31": {
+          "name": {
+            "en": "All Saints’ Day Eve",
+            "fil": "Bisperas ng Araw ng mga Santo"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
         "11-01": {
           "_name": "11-01",
           "type": "optional",
@@ -24011,13 +25032,37 @@
         "11-02": {
           "_name": "11-02",
           "type": "optional",
-          "note": "Non-working Day"
+          "note": "Non-working Day",
+          "disable": [
+            "2015-11-02",
+            "2016-11-02",
+            "2017-11-02",
+            "2021-11-02",
+            "2022-11-02",
+            "2025-11-02"
+          ]
+        },
+        "2021-11-02": {
+          "_name": "11-02",
+          "type": "observance",
+          "note": "Special working day"
+        },
+        "2022-11-02": {
+          "_name": "11-02",
+          "type": "observance",
+          "note": "Special working day"
         },
         "11-30": {
           "name": {
             "en": "Bonifacio Day",
             "fil": "Araw ng Kapanganakan ni Bonifacio"
-          }
+          },
+          "disable": [
+            "2023-11-30"
+          ],
+          "enable": [
+            "2023-11-27"
+          ]
         },
         "12-08": {
           "_name": "12-08",
@@ -24026,15 +25071,60 @@
             "fil": "Pagdiriwang ng Kalinis-linisang Paglilihi sa Mahal na Birheng Maria"
           },
           "type": "optional",
-          "note": "Non-working Day"
+          "note": "Non-working Day",
+          "active": [
+            {
+              "from": "2018-01-01"
+            }
+          ]
         },
         "12-24": {
           "_name": "12-24",
           "type": "optional",
-          "note": "Non-working Day"
+          "note": "Non-working Day",
+          "disable": [
+            "2017-12-24",
+            "2021-12-24",
+            "2022-12-24",
+            "2023-12-24"
+          ]
+        },
+        "2021-12-24": {
+          "_name": "12-24",
+          "type": "observance",
+          "note": "Special working day"
+        },
+        "2022-12-24": {
+          "_name": "12-24",
+          "type": "observance",
+          "note": "Special working day"
         },
         "12-25": {
           "_name": "12-25"
+        },
+        "2016-12-26": {
+          "name": {
+            "en": "Additional special non-working day",
+            "fil": "Karagdagang special non-working day"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
+        "2022-12-26": {
+          "name": {
+            "en": "Additional special non-working day",
+            "fil": "Karagdagang special non-working day"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
+        },
+        "2023-12-26": {
+          "name": {
+            "en": "Additional special non-working day",
+            "fil": "Karagdagang special non-working day"
+          },
+          "type": "optional",
+          "note": "Non-working Day"
         },
         "12-30": {
           "name": {
@@ -24045,7 +25135,21 @@
         "12-31": {
           "_name": "12-31",
           "type": "optional",
-          "note": "Non-working Day"
+          "note": "Non-working Day",
+          "disable": [
+            "2021-12-31",
+            "2022-12-31"
+          ]
+        },
+        "2021-12-31": {
+          "_name": "12-31",
+          "type": "observance",
+          "note": "Special working day"
+        },
+        "2022-12-31": {
+          "_name": "12-31",
+          "type": "observance",
+          "note": "Special working day"
         },
         "1 Muharram": {
           "type": "observance",
@@ -24056,10 +25160,36 @@
           "_name": "12 Rabi al-awwal"
         },
         "1 Shawwal": {
-          "_name": "1 Shawwal"
+          "_name": "1 Shawwal",
+          "disable": [
+            "2017-06-25",
+            "2019-06-04",
+            "2020-05-24",
+            "2022-05-02",
+            "2025-03-30"
+          ],
+          "enable": [
+            "2017-06-26",
+            "2019-06-05",
+            "2020-05-25",
+            "2022-05-03",
+            "2025-04-01"
+          ]
         },
         "10 Dhu al-Hijjah": {
-          "_name": "10 Dhu al-Hijjah"
+          "_name": "10 Dhu al-Hijjah",
+          "disable": [
+            "2015-09-23",
+            "2016-09-11",
+            "2019-08-11",
+            "2024-06-16"
+          ],
+          "enable": [
+            "2015-09-25",
+            "2016-09-12",
+            "2019-08-12",
+            "2024-06-17"
+          ]
         }
       }
     },
@@ -24076,6 +25206,10 @@
       ],
       "dayoff": "sunday",
       "days": {
+        "01-01": {
+          "_name": "01-01",
+          "type": "bank"
+        },
         "02-05": {
           "name": {
             "en": "Kashmir Day",
@@ -24097,6 +25231,14 @@
             "ur": "یومِ تکبیر"
           }
         },
+        "07-01": {
+          "name": {
+            "en": "Bank Holiday",
+            "ur": "بینک تعطیل"
+          },
+          "type": "bank",
+          "note": "Banks are closed to the public at the start of the fiscal year"
+        },
         "08-14": {
           "name": {
             "en": "Independence Day",
@@ -24115,6 +25257,33 @@
             "ur": "یومِ قائدِاعظم"
           }
         },
+        "12-26": {
+          "name": {
+            "en": "Day after Christmas",
+            "ur": "کرسمس کا اگلا دن"
+          },
+          "type": "optional",
+          "note": "Christian employees"
+        },
+        "1 Ramadan since 2023": {
+          "name": {
+            "en": "Bank Holiday (Zakat deduction)",
+            "ur": "بینک تعطیل (زکوٰۃ کی کٹوتی)"
+          },
+          "type": "bank",
+          "disable": [
+            "2023-03-23",
+            "2024-03-11",
+            "2025-03-01",
+            "2026-02-18"
+          ],
+          "enable": [
+            "2023-03-24",
+            "2024-03-12",
+            "2025-03-02",
+            "2026-02-19"
+          ]
+        },
         "9 Muharram P2D": {
           "name": {
             "en": "Ashura",
@@ -24125,9 +25294,97 @@
           "_name": "12 Rabi al-awwal"
         },
         "1 Shawwal P3D": {
-          "_name": "1 Shawwal"
+          "_name": "1 Shawwal",
+          "disable": [
+            "2014-07-28",
+            "2015-07-17",
+            "2017-06-25",
+            "2018-06-15",
+            "2019-06-04",
+            "2022-05-02",
+            "2023-04-21",
+            "2025-03-30",
+            "2026-03-20"
+          ]
         },
         "10 Dhu al-Hijjah P3D": {
+          "_name": "10 Dhu al-Hijjah",
+          "disable": [
+            "2014-10-04",
+            "2015-09-23",
+            "2016-09-11",
+            "2017-09-01",
+            "2018-08-21",
+            "2019-08-11",
+            "2020-07-31",
+            "2021-07-20",
+            "2022-07-09",
+            "2023-06-28",
+            "2024-06-16",
+            "2025-06-06"
+          ]
+        },
+        "2014-07-29 P3D": {
+          "_name": "1 Shawwal"
+        },
+        "2015-07-18 P3D": {
+          "_name": "1 Shawwal"
+        },
+        "2017-06-26 P3D": {
+          "_name": "1 Shawwal"
+        },
+        "2018-06-16 P3D": {
+          "_name": "1 Shawwal"
+        },
+        "2019-06-05 P3D": {
+          "_name": "1 Shawwal"
+        },
+        "2022-05-03 P3D": {
+          "_name": "1 Shawwal"
+        },
+        "2023-04-22 P3D": {
+          "_name": "1 Shawwal"
+        },
+        "2025-03-31 P3D": {
+          "_name": "1 Shawwal"
+        },
+        "2026-03-21 P3D": {
+          "_name": "1 Shawwal"
+        },
+        "2014-10-06 P3D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2015-09-25 P3D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2016-09-13 P3D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2017-09-02 P3D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2018-08-22 P3D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2019-08-12 P3D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2020-08-01 P3D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2021-07-21 P3D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2022-07-10 P3D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2023-06-29 P3D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2024-06-17 P3D": {
+          "_name": "10 Dhu al-Hijjah"
+        },
+        "2025-06-07 P3D": {
           "_name": "10 Dhu al-Hijjah"
         }
       },
@@ -24929,7 +26186,17 @@
           "_name": "05-01"
         },
         "05-02 if sunday then next monday": {
-          "_name": "05-01"
+          "_name": "05-01",
+          "disable": [
+            "2021-05-03",
+            "2027-05-03",
+            "2032-05-03"
+          ],
+          "enable": [
+            "2021-05-04",
+            "2027-05-04",
+            "2032-05-04"
+          ]
         },
         "11-11 if sunday then next monday": {
           "name": {
@@ -26293,6 +27560,7 @@
           ]
         },
         "2028-02-28": {
+          "_name": "1 Shawwal",
           "substitute": true,
           "name": {
             "en": "Hari Raya Puasa"
@@ -27233,6 +28501,13 @@
         "12-25": {
           "_name": "12-25"
         },
+        "2026-01-19": {
+          "name": {
+            "fr": "Jour férié",
+            "en": "Public holiday"
+          },
+          "note": "Senegal won the 2025 Africa Cup of Nations"
+        },
         "easter 1": {
           "_name": "easter 1"
         },
@@ -27246,16 +28521,40 @@
           "_name": "12 Rabi al-awwal"
         },
         "1 Shawwal and if sunday then next monday": {
-          "_name": "1 Shawwal"
+          "_name": "1 Shawwal",
+          "disable": [
+            "2025-03-30",
+            "2026-03-20"
+          ],
+          "enable": [
+            "2025-03-31",
+            "2026-03-21"
+          ]
         },
         "10 Dhu al-Hijjah and if sunday then next monday": {
-          "_name": "10 Dhu al-Hijjah"
+          "_name": "10 Dhu al-Hijjah",
+          "disable": [
+            "2025-06-06",
+            "2026-05-27"
+          ],
+          "enable": [
+            "2025-06-07",
+            "2026-05-28"
+          ]
         },
         "10 Muharram": {
           "_name": "10 Muharram"
         },
         "18 Safar": {
-          "name": "Magal de Touba"
+          "name": "Magal de Touba",
+          "disable": [
+            "2025-08-12",
+            "2026-08-01"
+          ],
+          "enable": [
+            "2025-08-13",
+            "2026-08-02"
+          ]
         }
       }
     },
@@ -27666,8 +28965,7 @@
       ],
       "days": {
         "01-01": {
-          "_name": "01-01",
-          "type": "observance"
+          "_name": "01-01"
         },
         "01-16": {
           "name": {
@@ -27704,14 +29002,20 @@
           },
           "type": "observance"
         },
-        "05-10": {
+        "05-10 prior to 2016": {
           "_name": "Mothers Day",
           "type": "optional",
           "note": "Public Offices only"
         },
-        "06-17": {
+        "05-10 since 2016": {
+          "_name": "Mothers Day"
+        },
+        "06-17 prior to 2013": {
           "_name": "Fathers Day",
           "type": "observance"
+        },
+        "06-17 since 2013": {
+          "_name": "Fathers Day"
         },
         "06-22": {
           "name": {
@@ -27777,7 +29081,7 @@
         "easter 1": {
           "_name": "easter 1"
         },
-        "04-27": {
+        "04-27 if sunday then previous saturday since 2014": {
           "name": {
             "nl": "Koningsdag",
             "en": "King’s Day"
@@ -28411,21 +29715,30 @@
           "_name": "01-01"
         },
         "01-14": {
+          "active": [
+            {
+              "from": "2012-01-01",
+              "to": "2022-01-01"
+            }
+          ],
           "name": {
             "fr": "Fête de la Révolution et de la Jeunesse",
-            "ar": "عيد الثورة و الشباب"
+            "ar": "عيد الثورة و الشباب",
+            "en": "Revolution and Youth Day"
           }
         },
         "03-20": {
           "name": {
             "fr": "Fête de l'indépendance",
-            "ar": "عيد الإستقلال"
+            "ar": "عيد الإستقلال",
+            "en": "Independence Day"
           }
         },
         "04-09": {
           "name": {
             "fr": "Journée des Martyrs",
-            "ar": "عيد الشهداء"
+            "ar": "عيد الشهداء",
+            "en": "Martyrs' Day"
           }
         },
         "12 Rabi al-awwal": {
@@ -28434,10 +29747,10 @@
         "1 Muharram": {
           "_name": "1 Muharram"
         },
-        "1 Shawwal": {
+        "1 Shawwal P3D": {
           "_name": "1 Shawwal"
         },
-        "10 Dhu al-Hijjah": {
+        "10 Dhu al-Hijjah P2D": {
           "_name": "10 Dhu al-Hijjah"
         },
         "05-01": {
@@ -28446,19 +29759,34 @@
         "07-25": {
           "name": {
             "fr": "Fête de la République",
-            "ar": "عيد الجمهورية"
+            "ar": "عيد الجمهورية",
+            "en": "Republic Day"
           }
         },
         "08-13": {
           "name": {
             "fr": "Fête de la Femme et de la Famille",
-            "ar": "عيد المرأة"
+            "ar": "عيد المرأة",
+            "en": "Women's Day"
           }
         },
         "10-15": {
           "name": {
             "fr": "Fête de l'Évacuation",
-            "ar": "عيد الجلاء"
+            "ar": "عيد الجلاء",
+            "en": "Evacuation Day"
+          }
+        },
+        "12-17": {
+          "active": [
+            {
+              "from": "2021-01-01"
+            }
+          ],
+          "name": {
+            "fr": "Fête de la Révolution",
+            "ar": "عيد الثورة",
+            "en": "Revolution Day"
           }
         }
       }
@@ -28622,11 +29950,11 @@
           "_name": "easter -2"
         },
         "easter": {
-          "_name": "easter"
+          "_name": "easter",
+          "type": "observance"
         },
         "easter 1": {
-          "_name": "easter 1",
-          "type": "observance"
+          "_name": "easter 1"
         },
         "03-30 and if Sunday then next Monday": {
           "substitute": true,
@@ -28678,11 +30006,7 @@
         "2012-11-13": {
           "_name": "Deepavali"
         },
-        "2013-11-03": {
-          "_name": "Deepavali"
-        },
-        "2013-11-04": {
-          "substitute": true,
+        "2013-11-02": {
           "_name": "Deepavali"
         },
         "2014-10-23": {
@@ -29296,14 +30620,7 @@
       ],
       "dayoff": "sunday",
       "days": {
-        "01-01 and if saturday, sunday then next tuesday": {
-          "_name": "01-01",
-          "name": {
-            "en": "New Year"
-          },
-          "substitute": true
-        },
-        "01-02 and if saturday, sunday then next monday": {
+        "01-01 and if saturday, sunday then next monday": {
           "_name": "01-01",
           "name": {
             "en": "New Year"
@@ -29353,10 +30670,17 @@
           "_name": "05-01",
           "substitute": true
         },
-        "05-09 and if saturday, sunday then next monday": {
+        "05-09 and if saturday, sunday then next monday prior to 2024": {
           "name": {
             "uk": "День перемоги над нацизмом у Другій світовій війні",
             "en": "Victory Day"
+          },
+          "substitute": true
+        },
+        "05-08 and if saturday, sunday then next monday since 2024": {
+          "name": {
+            "uk": "День пам’яті та перемоги над нацизмом у Другій світовій війні 1939-1945 років",
+            "en": "Day of Remembrance and Victory over Nazism in World War II 1939-1945"
           },
           "substitute": true
         },
@@ -30487,6 +31811,12 @@
             "easter -2": {
               "_name": "easter -2"
             },
+            "06-19 and if sunday then next monday if saturday then previous friday since 2021": false,
+            "3rd friday in June since 2021": {
+              "name": {
+                "en": "Juneteenth Day"
+              }
+            },
             "tuesday after 1st monday in November": {
               "name": {
                 "en": "Election Day"
@@ -30997,10 +32327,12 @@
           "type": "observance"
         },
         "easter -3": {
-          "_name": "easter -3"
+          "_name": "easter -3",
+          "type": "observance"
         },
         "easter -2": {
-          "_name": "easter -2"
+          "_name": "easter -2",
+          "type": "observance"
         },
         "easter": {
           "_name": "easter",
@@ -31076,77 +32408,257 @@
         "Asia/Tashkent"
       ],
       "days": {
-        "01-01 and if saturday,sunday then next monday": {
-          "substitute": true,
+        "01-01": {
           "name": {
             "uz": "Yangi yil bayrami",
             "ru": "Новый год",
             "en": "New Year’s Day"
           }
         },
-        "03-08 and if saturday,sunday then next monday": {
+        "substitutes 01-01 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday": {
           "substitute": true,
+          "name": {
+            "uz": "Yangi yil bayrami",
+            "ru": "Новый год",
+            "en": "New Year’s Day"
+          },
+          "active": [
+            {
+              "from": "2023-04-30"
+            }
+          ]
+        },
+        "03-08": {
           "name": {
             "uz": "Xalqaro xotin-qizlar kuni",
             "ru": "Международный женский день",
             "en": "International Women’s Day"
           }
         },
-        "03-21 and if saturday,sunday then next monday": {
+        "substitutes 03-08 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday": {
+          "substitute": true,
+          "name": {
+            "uz": "Xalqaro xotin-qizlar kuni",
+            "ru": "Международный женский день",
+            "en": "International Women’s Day"
+          },
+          "active": [
+            {
+              "from": "2023-04-30"
+            }
+          ]
+        },
+        "03-21": {
+          "name": {
+            "uz": "Navroʻz bayrami",
+            "ru": "Праздник Навруз",
+            "en": "Nowruz"
+          },
+          "active": [
+            {
+              "from": "1991-01-01"
+            }
+          ]
+        },
+        "substitutes 03-21 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday": {
           "substitute": true,
           "name": {
             "uz": "Navroʻz bayrami",
             "ru": "Праздник Навруз",
             "en": "Nowruz"
+          },
+          "active": [
+            {
+              "from": "2023-04-30"
+            }
+          ]
+        },
+        "05-09 prior to 1999": {
+          "name": {
+            "uz": "Gʻalaba kuni",
+            "ru": "День Победы",
+            "en": "Victory Day"
           }
         },
-        "05-09 and if saturday,sunday then next monday": {
-          "substitute": true,
+        "05-09 since 1999": {
           "name": {
             "uz": "Xotira va qadrlash kuni",
             "ru": "День памяти и почестей",
             "en": "Day of Memory and Honour"
           }
         },
-        "09-01 and if saturday,sunday then next monday": {
+        "substitutes 05-09 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday": {
+          "substitute": true,
+          "name": {
+            "uz": "Xotira va qadrlash kuni",
+            "ru": "День памяти и почестей",
+            "en": "Day of Memory and Honour"
+          },
+          "active": [
+            {
+              "from": "2023-04-30"
+            }
+          ]
+        },
+        "09-01": {
+          "name": {
+            "uz": "Mustaqillik kuni",
+            "ru": "День независимости",
+            "en": "Independence Day"
+          },
+          "active": [
+            {
+              "from": "1992-01-01"
+            }
+          ]
+        },
+        "substitutes 09-01 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday": {
           "substitute": true,
           "name": {
             "uz": "Mustaqillik kuni",
             "ru": "День независимости",
             "en": "Independence Day"
-          }
+          },
+          "active": [
+            {
+              "from": "2023-04-30"
+            }
+          ]
         },
-        "10-01 and if saturday,sunday then next monday": {
+        "10-01": {
+          "name": {
+            "uz": "Oʻqituvchi va murabbiylar kuni",
+            "ru": "День учителя и наставника",
+            "en": "Teachers and Mentors Day"
+          },
+          "active": [
+            {
+              "from": "1997-01-01"
+            }
+          ]
+        },
+        "substitutes 10-01 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday": {
           "substitute": true,
           "name": {
             "uz": "Oʻqituvchi va murabbiylar kuni",
             "ru": "День учителя и наставника",
             "en": "Teachers and Mentors Day"
-          }
+          },
+          "active": [
+            {
+              "from": "2023-04-30"
+            }
+          ]
         },
-        "12-08 and if saturday,sunday then next monday": {
+        "12-08": {
+          "name": {
+            "uz": "Konstitutsiya kuni",
+            "ru": "День Конституции",
+            "en": "Constitution Day"
+          },
+          "active": [
+            {
+              "from": "1993-01-01"
+            }
+          ]
+        },
+        "substitutes 12-08 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday": {
           "substitute": true,
           "name": {
             "uz": "Konstitutsiya kuni",
             "ru": "День Конституции",
             "en": "Constitution Day"
-          }
+          },
+          "active": [
+            {
+              "from": "2023-04-30"
+            }
+          ]
         },
-        "1 Shawwal and if saturday,sunday then next monday": {
+        "1 Shawwal": {
+          "name": {
+            "uz": "Roʻza hayiti",
+            "ru": "Руза хайит",
+            "en": "Eid al-Fitr"
+          },
+          "active": [
+            {
+              "from": "1992-01-01"
+            }
+          ],
+          "disable": [
+            "2009-09-20",
+            "2011-08-30",
+            "2013-08-08",
+            "2015-07-17",
+            "2017-06-25",
+            "2019-06-04"
+          ],
+          "enable": [
+            "2009-09-21",
+            "2011-08-31",
+            "2013-08-09",
+            "2015-07-18",
+            "2017-06-26",
+            "2019-06-05"
+          ]
+        },
+        "substitutes 1 Shawwal if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday": {
           "substitute": true,
           "name": {
             "uz": "Roʻza hayiti",
             "ru": "Руза хайит",
             "en": "Eid al-Fitr"
-          }
+          },
+          "active": [
+            {
+              "from": "2023-04-30"
+            }
+          ]
         },
-        "10 Dhu al-Hijjah and if saturday,sunday then next monday": {
-          "substitute": true,
+        "10 Dhu al-Hijjah": {
+          "name": {
+            "uz": "Qurbon hayiti",
+            "ru": "Курбан хайит",
+            "en": "Eid al-Adha"
+          },
+          "active": [
+            {
+              "from": "1991-01-01"
+            }
+          ],
+          "disable": [
+            "2006-12-31",
+            "2007-12-20",
+            "2015-09-23",
+            "2016-09-11"
+          ],
+          "enable": [
+            "2006-12-30",
+            "2007-12-19",
+            "2015-09-24",
+            "2016-09-12"
+          ]
+        },
+        "2006-01-10": {
           "name": {
             "uz": "Qurbon hayiti",
             "ru": "Курбан хайит",
             "en": "Eid al-Adha"
           }
+        },
+        "substitutes 10 Dhu al-Hijjah if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday": {
+          "substitute": true,
+          "name": {
+            "uz": "Qurbon hayiti",
+            "ru": "Курбан хайит",
+            "en": "Eid al-Adha"
+          },
+          "active": [
+            {
+              "from": "2023-04-30"
+            }
+          ]
         }
       }
     },
@@ -32156,8 +33668,9 @@
         "02-21": {
           "name": "Mémoire du père de l'indépendance Rév. Dr. W.H. Lini"
         },
-        "02-22": {
-          "_name": "Public Holiday"
+        "2021-02-22": {
+          "substitute": true,
+          "name": "Mémoire du père de l'indépendance Rév. Dr. W.H. Lini"
         },
         "03-05": {
           "name": "Fête des chefs coutumiers"
@@ -32183,13 +33696,14 @@
         "08-15": {
           "_name": "08-15"
         },
-        "08-16": {
-          "_name": "Public Holiday"
+        "2021-08-16": {
+          "substitute": true,
+          "_name": "08-15"
         },
         "10-05": {
           "_name": "Constitution Day"
         },
-        "10-29": {
+        "11-29": {
           "name": "Jour de l'Unité"
         },
         "12-25": {
@@ -32198,8 +33712,9 @@
         "12-26": {
           "name": "Fête de Famille"
         },
-        "12-27": {
-          "_name": "Public Holiday"
+        "2021-12-27": {
+          "substitute": true,
+          "name": "Fête de Famille"
         }
       }
     },
@@ -32466,7 +33981,8 @@
           "substitute": true,
           "_name": "01-01"
         },
-        "03-09": {
+        "03-08 and if sunday then next monday since 2008": {
+          "substitute": true,
           "name": {
             "en": "Women’s Day"
           }
@@ -32508,13 +34024,13 @@
             "en": "Farmers’ Day"
           }
         },
-        "04-28 since 2022 and if sunday then next monday": {
+        "04-28 and if sunday then next monday since 2022": {
           "substitute": true,
           "name": {
             "en": "Kenneth Kaunda Day"
           }
         },
-        "10-18 and if sunday then next monday": {
+        "10-18 and if sunday then next monday since 2016 and prior to 2026": {
           "substitute": true,
           "name": {
             "en": "National Day of Prayers"
@@ -32527,6 +34043,12 @@
         "12-25 and if sunday then next monday": {
           "substitute": true,
           "_name": "12-25"
+        },
+        "12-29 and if sunday then next monday since 2026": {
+          "substitute": true,
+          "name": {
+            "en": "National Day of Prayer and Christian Heritage"
+          }
         }
       }
     },
@@ -33832,7 +35354,7 @@
         "fr": "Fête des Mères",
         "hr": "Majčin dan",
         "hu": "anyák napja",
-        "hy": "Ցեղասպանության զոհերի հիշատակի օր",
+        "hy": "Մայրերի օր",
         "is": "Mæðradagurinn",
         "it": "Festa della mamma",
         "lt": "Motinos diena",

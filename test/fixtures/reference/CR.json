@@ -14,7 +14,7 @@
       ["2010-08-02","2010-08-02 00:00:00","2010-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2010-08-15","2010-08-15 00:00:00","2010-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
       ["2010-09-15","2010-09-15 00:00:00","2010-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2010-10-12","2010-10-12 00:00:00","2010-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2010-10-18","2010-10-18 00:00:00","2010-10-19 00:00:00","Día de la Raza","public","10-12 if tuesday,wednesday,thursday,friday then next monday prior to 2020",false,null],
       ["2010-12-25","2010-12-25 00:00:00","2010-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2011": [
@@ -28,7 +28,7 @@
       ["2011-08-02","2011-08-02 00:00:00","2011-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2011-08-15","2011-08-15 00:00:00","2011-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
       ["2011-09-15","2011-09-15 00:00:00","2011-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2011-10-12","2011-10-12 00:00:00","2011-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2011-10-17","2011-10-17 00:00:00","2011-10-18 00:00:00","Día de la Raza","public","10-12 if tuesday,wednesday,thursday,friday then next monday prior to 2020",false,null],
       ["2011-12-25","2011-12-25 00:00:00","2011-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2012": [
@@ -42,7 +42,7 @@
       ["2012-08-02","2012-08-02 00:00:00","2012-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2012-08-15","2012-08-15 00:00:00","2012-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
       ["2012-09-15","2012-09-15 00:00:00","2012-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2012-10-12","2012-10-12 00:00:00","2012-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2012-10-15","2012-10-15 00:00:00","2012-10-16 00:00:00","Día de la Raza","public","10-12 if tuesday,wednesday,thursday,friday then next monday prior to 2020",false,null],
       ["2012-12-25","2012-12-25 00:00:00","2012-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2013": [
@@ -56,7 +56,7 @@
       ["2013-08-02","2013-08-02 00:00:00","2013-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2013-08-15","2013-08-15 00:00:00","2013-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
       ["2013-09-15","2013-09-15 00:00:00","2013-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2013-10-12","2013-10-12 00:00:00","2013-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2013-10-12","2013-10-12 00:00:00","2013-10-13 00:00:00","Día de la Raza","public","10-12 if tuesday,wednesday,thursday,friday then next monday prior to 2020",false,null],
       ["2013-12-25","2013-12-25 00:00:00","2013-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2014": [
@@ -70,7 +70,7 @@
       ["2014-08-02","2014-08-02 00:00:00","2014-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2014-08-15","2014-08-15 00:00:00","2014-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
       ["2014-09-15","2014-09-15 00:00:00","2014-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2014-10-12","2014-10-12 00:00:00","2014-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2014-10-12","2014-10-12 00:00:00","2014-10-13 00:00:00","Día de la Raza","public","10-12 if tuesday,wednesday,thursday,friday then next monday prior to 2020",false,null],
       ["2014-12-25","2014-12-25 00:00:00","2014-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2015": [
@@ -84,7 +84,7 @@
       ["2015-08-02","2015-08-02 00:00:00","2015-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2015-08-15","2015-08-15 00:00:00","2015-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
       ["2015-09-15","2015-09-15 00:00:00","2015-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2015-10-09","2015-10-09 00:00:00","2015-10-10 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2015-10-12","2015-10-12 00:00:00","2015-10-13 00:00:00","Día de la Raza","public","10-12 if tuesday,wednesday,thursday,friday then next monday prior to 2020",false,null],
       ["2015-12-25","2015-12-25 00:00:00","2015-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2016": [
@@ -98,7 +98,7 @@
       ["2016-08-02","2016-08-02 00:00:00","2016-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2016-08-15","2016-08-15 00:00:00","2016-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
       ["2016-09-15","2016-09-15 00:00:00","2016-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2016-10-12","2016-10-12 00:00:00","2016-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2016-10-17","2016-10-17 00:00:00","2016-10-18 00:00:00","Día de la Raza","public","10-12 if tuesday,wednesday,thursday,friday then next monday prior to 2020",false,null],
       ["2016-12-25","2016-12-25 00:00:00","2016-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2017": [
@@ -112,7 +112,7 @@
       ["2017-08-02","2017-08-02 00:00:00","2017-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2017-08-15","2017-08-15 00:00:00","2017-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
       ["2017-09-15","2017-09-15 00:00:00","2017-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2017-10-12","2017-10-12 00:00:00","2017-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2017-10-16","2017-10-16 00:00:00","2017-10-17 00:00:00","Día de la Raza","public","10-12 if tuesday,wednesday,thursday,friday then next monday prior to 2020",false,null],
       ["2017-12-25","2017-12-25 00:00:00","2017-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2018": [
@@ -126,7 +126,7 @@
       ["2018-08-02","2018-08-02 00:00:00","2018-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2018-08-15","2018-08-15 00:00:00","2018-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
       ["2018-09-15","2018-09-15 00:00:00","2018-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2018-10-12","2018-10-12 00:00:00","2018-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2018-10-15","2018-10-15 00:00:00","2018-10-16 00:00:00","Día de la Raza","public","10-12 if tuesday,wednesday,thursday,friday then next monday prior to 2020",false,null],
       ["2018-12-25","2018-12-25 00:00:00","2018-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2019": [
@@ -140,7 +140,7 @@
       ["2019-08-02","2019-08-02 00:00:00","2019-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2019-08-15","2019-08-15 00:00:00","2019-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
       ["2019-09-15","2019-09-15 00:00:00","2019-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2019-10-12","2019-10-12 00:00:00","2019-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2019-10-12","2019-10-12 00:00:00","2019-10-13 00:00:00","Día de la Raza","public","10-12 if tuesday,wednesday,thursday,friday then next monday prior to 2020",false,null],
       ["2019-12-25","2019-12-25 00:00:00","2019-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2020": [
@@ -150,11 +150,11 @@
       ["2020-04-11","2020-04-11 00:00:00","2020-04-12 00:00:00","Gesta Heroica de Juan Santamaría","public","04-11",false,null],
       ["2020-04-12","2020-04-12 00:00:00","2020-04-13 00:00:00","Pascua","observance","easter",false,null],
       ["2020-05-01","2020-05-01 00:00:00","2020-05-02 00:00:00","Día del Trabajador","public","05-01",false,null],
-      ["2020-07-25","2020-07-25 00:00:00","2020-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
+      ["2020-07-27","2020-07-27 00:00:00","2020-07-28 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2020-08-02","2020-08-02 00:00:00","2020-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
-      ["2020-08-15","2020-08-15 00:00:00","2020-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
-      ["2020-09-15","2020-09-15 00:00:00","2020-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2020-10-09","2020-10-09 00:00:00","2020-10-10 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2020-08-17","2020-08-17 00:00:00","2020-08-18 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2020-09-14","2020-09-14 00:00:00","2020-09-15 00:00:00","Día de la Independencia","public","09-15",false,null],
+      ["2020-11-30","2020-11-30 00:00:00","2020-12-01 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2020-12-25","2020-12-25 00:00:00","2020-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2021": [
@@ -163,12 +163,12 @@
       ["2021-04-02","2021-04-02 00:00:00","2021-04-03 00:00:00","Viernes Santo","public","easter -2",false,null],
       ["2021-04-04","2021-04-04 00:00:00","2021-04-05 00:00:00","Pascua","observance","easter",false,null],
       ["2021-04-11","2021-04-11 00:00:00","2021-04-12 00:00:00","Gesta Heroica de Juan Santamaría","public","04-11",false,null],
-      ["2021-05-01","2021-05-01 00:00:00","2021-05-02 00:00:00","Día del Trabajador","public","05-01",false,null],
-      ["2021-07-25","2021-07-25 00:00:00","2021-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
+      ["2021-05-03","2021-05-03 00:00:00","2021-05-04 00:00:00","Día del Trabajador","public","05-01",false,null],
+      ["2021-07-26","2021-07-26 00:00:00","2021-07-27 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2021-08-02","2021-08-02 00:00:00","2021-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2021-08-15","2021-08-15 00:00:00","2021-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
-      ["2021-09-15","2021-09-15 00:00:00","2021-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2021-10-12","2021-10-12 00:00:00","2021-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2021-09-13","2021-09-13 00:00:00","2021-09-14 00:00:00","Día de la Independencia","public","09-15",false,null],
+      ["2021-11-29","2021-11-29 00:00:00","2021-11-30 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2021-12-25","2021-12-25 00:00:00","2021-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2022": [
@@ -181,8 +181,9 @@
       ["2022-07-25","2022-07-25 00:00:00","2022-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2022-08-02","2022-08-02 00:00:00","2022-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2022-08-15","2022-08-15 00:00:00","2022-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
-      ["2022-09-15","2022-09-15 00:00:00","2022-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2022-10-12","2022-10-12 00:00:00","2022-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2022-09-04","2022-09-04 00:00:00","2022-09-05 00:00:00","Día de la Persona Negra y la Cultura Afrocostarricense","public","08-31 since 2022",false,null],
+      ["2022-09-19","2022-09-19 00:00:00","2022-09-20 00:00:00","Día de la Independencia","public","09-15",false,null],
+      ["2022-12-05","2022-12-05 00:00:00","2022-12-06 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2022-12-25","2022-12-25 00:00:00","2022-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2023": [
@@ -190,13 +191,14 @@
       ["2023-04-06","2023-04-06 00:00:00","2023-04-07 00:00:00","Jueves Santo","public","easter -3",false,null],
       ["2023-04-07","2023-04-07 00:00:00","2023-04-08 00:00:00","Viernes Santo","public","easter -2",false,null],
       ["2023-04-09","2023-04-09 00:00:00","2023-04-10 00:00:00","Pascua","observance","easter",false,null],
-      ["2023-04-11","2023-04-11 00:00:00","2023-04-12 00:00:00","Gesta Heroica de Juan Santamaría","public","04-11",false,null],
+      ["2023-04-10","2023-04-10 00:00:00","2023-04-11 00:00:00","Gesta Heroica de Juan Santamaría","public","04-11",false,null],
       ["2023-05-01","2023-05-01 00:00:00","2023-05-02 00:00:00","Día del Trabajador","public","05-01",false,null],
-      ["2023-07-25","2023-07-25 00:00:00","2023-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
+      ["2023-07-24","2023-07-24 00:00:00","2023-07-25 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2023-08-02","2023-08-02 00:00:00","2023-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
-      ["2023-08-15","2023-08-15 00:00:00","2023-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2023-08-14","2023-08-14 00:00:00","2023-08-15 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2023-09-03","2023-09-03 00:00:00","2023-09-04 00:00:00","Día de la Persona Negra y la Cultura Afrocostarricense","public","08-31 since 2022",false,null],
       ["2023-09-15","2023-09-15 00:00:00","2023-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2023-10-12","2023-10-12 00:00:00","2023-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2023-12-01","2023-12-01 00:00:00","2023-12-02 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2023-12-25","2023-12-25 00:00:00","2023-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2024": [
@@ -204,13 +206,14 @@
       ["2024-03-28","2024-03-28 00:00:00","2024-03-29 00:00:00","Jueves Santo","public","easter -3",false,null],
       ["2024-03-29","2024-03-29 00:00:00","2024-03-30 00:00:00","Viernes Santo","public","easter -2",false,null],
       ["2024-03-31","2024-03-31 00:00:00","2024-04-01 00:00:00","Pascua","observance","easter",false,null],
-      ["2024-04-11","2024-04-11 00:00:00","2024-04-12 00:00:00","Gesta Heroica de Juan Santamaría","public","04-11",false,null],
+      ["2024-04-15","2024-04-15 00:00:00","2024-04-16 00:00:00","Gesta Heroica de Juan Santamaría","public","04-11",false,null],
       ["2024-05-01","2024-05-01 00:00:00","2024-05-02 00:00:00","Día del Trabajador","public","05-01",false,null],
-      ["2024-07-25","2024-07-25 00:00:00","2024-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
+      ["2024-07-29","2024-07-29 00:00:00","2024-07-30 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2024-08-02","2024-08-02 00:00:00","2024-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
-      ["2024-08-15","2024-08-15 00:00:00","2024-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2024-08-19","2024-08-19 00:00:00","2024-08-20 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2024-08-31","2024-08-31 00:00:00","2024-09-01 00:00:00","Día de la Persona Negra y la Cultura Afrocostarricense","public","08-31 since 2022",false,null],
       ["2024-09-15","2024-09-15 00:00:00","2024-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2024-10-12","2024-10-12 00:00:00","2024-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2024-12-01","2024-12-01 00:00:00","2024-12-02 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2024-12-25","2024-12-25 00:00:00","2024-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2025": [
@@ -223,8 +226,9 @@
       ["2025-07-25","2025-07-25 00:00:00","2025-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2025-08-02","2025-08-02 00:00:00","2025-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2025-08-15","2025-08-15 00:00:00","2025-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2025-08-31","2025-08-31 00:00:00","2025-09-01 00:00:00","Día de la Persona Negra y la Cultura Afrocostarricense","public","08-31 since 2022",false,null],
       ["2025-09-15","2025-09-15 00:00:00","2025-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2025-10-12","2025-10-12 00:00:00","2025-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2025-12-01","2025-12-01 00:00:00","2025-12-02 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2025-12-25","2025-12-25 00:00:00","2025-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2026": [
@@ -237,8 +241,9 @@
       ["2026-07-25","2026-07-25 00:00:00","2026-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2026-08-02","2026-08-02 00:00:00","2026-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2026-08-15","2026-08-15 00:00:00","2026-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2026-08-31","2026-08-31 00:00:00","2026-09-01 00:00:00","Día de la Persona Negra y la Cultura Afrocostarricense","public","08-31 since 2022",false,null],
       ["2026-09-15","2026-09-15 00:00:00","2026-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2026-10-09","2026-10-09 00:00:00","2026-10-10 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2026-12-01","2026-12-01 00:00:00","2026-12-02 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2026-12-25","2026-12-25 00:00:00","2026-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2027": [
@@ -251,8 +256,9 @@
       ["2027-07-25","2027-07-25 00:00:00","2027-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2027-08-02","2027-08-02 00:00:00","2027-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2027-08-15","2027-08-15 00:00:00","2027-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2027-08-31","2027-08-31 00:00:00","2027-09-01 00:00:00","Día de la Persona Negra y la Cultura Afrocostarricense","public","08-31 since 2022",false,null],
       ["2027-09-15","2027-09-15 00:00:00","2027-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2027-10-12","2027-10-12 00:00:00","2027-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2027-12-01","2027-12-01 00:00:00","2027-12-02 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2027-12-25","2027-12-25 00:00:00","2027-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2028": [
@@ -265,8 +271,9 @@
       ["2028-07-25","2028-07-25 00:00:00","2028-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2028-08-02","2028-08-02 00:00:00","2028-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2028-08-15","2028-08-15 00:00:00","2028-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2028-08-31","2028-08-31 00:00:00","2028-09-01 00:00:00","Día de la Persona Negra y la Cultura Afrocostarricense","public","08-31 since 2022",false,null],
       ["2028-09-15","2028-09-15 00:00:00","2028-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2028-10-12","2028-10-12 00:00:00","2028-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2028-12-01","2028-12-01 00:00:00","2028-12-02 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2028-12-25","2028-12-25 00:00:00","2028-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2029": [
@@ -279,8 +286,9 @@
       ["2029-07-25","2029-07-25 00:00:00","2029-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2029-08-02","2029-08-02 00:00:00","2029-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2029-08-15","2029-08-15 00:00:00","2029-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2029-08-31","2029-08-31 00:00:00","2029-09-01 00:00:00","Día de la Persona Negra y la Cultura Afrocostarricense","public","08-31 since 2022",false,null],
       ["2029-09-15","2029-09-15 00:00:00","2029-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2029-10-12","2029-10-12 00:00:00","2029-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2029-12-01","2029-12-01 00:00:00","2029-12-02 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2029-12-25","2029-12-25 00:00:00","2029-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2030": [
@@ -293,8 +301,9 @@
       ["2030-07-25","2030-07-25 00:00:00","2030-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2030-08-02","2030-08-02 00:00:00","2030-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2030-08-15","2030-08-15 00:00:00","2030-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2030-08-31","2030-08-31 00:00:00","2030-09-01 00:00:00","Día de la Persona Negra y la Cultura Afrocostarricense","public","08-31 since 2022",false,null],
       ["2030-09-15","2030-09-15 00:00:00","2030-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2030-10-12","2030-10-12 00:00:00","2030-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2030-12-01","2030-12-01 00:00:00","2030-12-02 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2030-12-25","2030-12-25 00:00:00","2030-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2031": [
@@ -307,8 +316,9 @@
       ["2031-07-25","2031-07-25 00:00:00","2031-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2031-08-02","2031-08-02 00:00:00","2031-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2031-08-15","2031-08-15 00:00:00","2031-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2031-08-31","2031-08-31 00:00:00","2031-09-01 00:00:00","Día de la Persona Negra y la Cultura Afrocostarricense","public","08-31 since 2022",false,null],
       ["2031-09-15","2031-09-15 00:00:00","2031-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2031-10-12","2031-10-12 00:00:00","2031-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2031-12-01","2031-12-01 00:00:00","2031-12-02 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2031-12-25","2031-12-25 00:00:00","2031-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2032": [
@@ -321,8 +331,9 @@
       ["2032-07-25","2032-07-25 00:00:00","2032-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2032-08-02","2032-08-02 00:00:00","2032-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2032-08-15","2032-08-15 00:00:00","2032-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2032-08-31","2032-08-31 00:00:00","2032-09-01 00:00:00","Día de la Persona Negra y la Cultura Afrocostarricense","public","08-31 since 2022",false,null],
       ["2032-09-15","2032-09-15 00:00:00","2032-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2032-10-12","2032-10-12 00:00:00","2032-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2032-12-01","2032-12-01 00:00:00","2032-12-02 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2032-12-25","2032-12-25 00:00:00","2032-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2033": [
@@ -335,8 +346,9 @@
       ["2033-07-25","2033-07-25 00:00:00","2033-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2033-08-02","2033-08-02 00:00:00","2033-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2033-08-15","2033-08-15 00:00:00","2033-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2033-08-31","2033-08-31 00:00:00","2033-09-01 00:00:00","Día de la Persona Negra y la Cultura Afrocostarricense","public","08-31 since 2022",false,null],
       ["2033-09-15","2033-09-15 00:00:00","2033-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2033-10-12","2033-10-12 00:00:00","2033-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2033-12-01","2033-12-01 00:00:00","2033-12-02 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2033-12-25","2033-12-25 00:00:00","2033-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2034": [
@@ -349,8 +361,9 @@
       ["2034-07-25","2034-07-25 00:00:00","2034-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2034-08-02","2034-08-02 00:00:00","2034-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2034-08-15","2034-08-15 00:00:00","2034-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2034-08-31","2034-08-31 00:00:00","2034-09-01 00:00:00","Día de la Persona Negra y la Cultura Afrocostarricense","public","08-31 since 2022",false,null],
       ["2034-09-15","2034-09-15 00:00:00","2034-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2034-10-12","2034-10-12 00:00:00","2034-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2034-12-01","2034-12-01 00:00:00","2034-12-02 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2034-12-25","2034-12-25 00:00:00","2034-12-26 00:00:00","Navidad","public","12-25",false,null]
     ],
     "2035": [
@@ -363,8 +376,9 @@
       ["2035-07-25","2035-07-25 00:00:00","2035-07-26 00:00:00","Anexión del Partido de Nicoya","public","07-25",false,null],
       ["2035-08-02","2035-08-02 00:00:00","2035-08-03 00:00:00","Día de la Virgen de los Ángeles","public","08-02",false,null],
       ["2035-08-15","2035-08-15 00:00:00","2035-08-16 00:00:00","Día de la Madre","public","08-15",false,null],
+      ["2035-08-31","2035-08-31 00:00:00","2035-09-01 00:00:00","Día de la Persona Negra y la Cultura Afrocostarricense","public","08-31 since 2022",false,null],
       ["2035-09-15","2035-09-15 00:00:00","2035-09-16 00:00:00","Día de la Independencia","public","09-15",false,null],
-      ["2035-10-12","2035-10-12 00:00:00","2035-10-13 00:00:00","Día de la Raza","public","10-12 if monday then previous friday",false,null],
+      ["2035-12-01","2035-12-01 00:00:00","2035-12-02 00:00:00","Día de la Abolición del Ejército","public","12-01 since 2020",false,null],
       ["2035-12-25","2035-12-25 00:00:00","2035-12-26 00:00:00","Navidad","public","12-25",false,null]
     ]
   },
